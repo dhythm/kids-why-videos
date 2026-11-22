@@ -1,0 +1,114 @@
+{
+  "s01_a": {
+    "duration": 3.433469,
+    "hash": "5d07e33db294"
+  },
+  "s01_b": {
+    "duration": 1.82102,
+    "hash": "92433df9e215"
+  },
+  "s01_c": {
+    "duration": 3.367619,
+    "hash": "1689d30427f9"
+  },
+  "s02_a": {
+    "duration": 4.816848,
+    "hash": "cf84b420d51f"
+  },
+  "s02_b": {
+    "duration": 3.568821,
+    "hash": "5ccc59dd0c64"
+  },
+  "s02_c": {
+    "duration": 3.732154,
+    "hash": "7e9b27bac195"
+  },
+  "s03_a": {
+    "duration": 3.843855,
+    "hash": "11de0844bfcf"
+  },
+  "s03_b": {
+    "duration": 2.659433,
+    "hash": "24abe0c267f6"
+  },
+  "s03_c": {
+    "duration": 4.472086,
+    "hash": "b2ce30302721"
+  },
+  "s04_a": {
+    "duration": 3.80483,
+    "hash": "8cf8e1898ffd"
+  },
+  "s04_b": {
+    "duration": 2.405147,
+    "hash": "4034b71ad849"
+  },
+  "s04_c": {
+    "duration": 4.479615,
+    "hash": "7c39e5cd8fee"
+  },
+  "s05_a": {
+    "duration": 3.821701,
+    "hash": "83f3e2f13edd"
+  },
+  "s05_b": {
+    "duration": 6.141293,
+    "hash": "483bd1a413a9"
+  },
+  "s05_c": {
+    "duration": 2.858912,
+    "hash": "dc0273e12237"
+  },
+  "s06_a": {
+    "duration": 2.991769,
+    "hash": "7114a7788d03"
+  },
+  "s06_b": {
+    "duration": 2.872971,
+    "hash": "c94a5647e997"
+  },
+  "s06_c": {
+    "duration": 3.25966,
+    "hash": "2933d4c97dd5"
+  },
+  "s07_a": {
+    "duration": 2.989025,
+    "hash": "cb5223406fc4"
+  },
+  "s07_b": {
+    "duration": 3.510431,
+    "hash": "16bcd480732f"
+  },
+  "s07_c": {
+    "duration": 2.494739,
+    "hash": "2521cc9c6239"
+  },
+  "s08_a": {
+    "duration": 3.564943,
+    "hash": "acc106fcafe0"
+  },
+  "s08_b": {
+    "duration": 2.826508,
+    "hash": "bb3b30b4717d"
+  },
+  "s08_c": {
+    "duration": 3.014603,
+    "hash": "c7a859a7b572"
+  },
+  "s08_d": {
+    "duration": 1.857143,
+    "hash": "770461f07931"
+  },
+  "s09_a": {
+    "duration": 3.254082,
+    "hash": "a67bb45526db"
+  },
+  "s09_b": {
+    "duration": 2.923061,
+    "hash": "79f1afb7cffd"
+  },
+  "s09_c": {
+    "duration": 3.344739,
+    "hash": "1f46cc540846"
+  }
+}
