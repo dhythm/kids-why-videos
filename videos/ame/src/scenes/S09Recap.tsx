@@ -80,8 +80,8 @@ export const S09Recap: React.FC = () => {
           <DotsBg color="#fff6e0" dot="#ffe8bd" />
           <Rainbow x={960} y={960} r={600} p={ip(f, [BYE + 15, BYE + 75], [0, 1])} />
           <ellipse cx={960} cy={1150} rx={1400} ry={300} fill="#b8e6a0" />
-          <Kid x={1220} y={688} s={1.3} frame={f} shirt="#8ecae6" pants="#6d597a" hair="#3d2b1f" longHair />
-          <Kid x={700} y={730} s={1.05} frame={f} armUp={ip(f, [SEEYOU, SEEYOU + 18], [0, 1])} />
+          <Kid x={1220} y={688} s={1.3} frame={f} shirt="#8ecae6" pants="#6d597a" hair="#3d2b1f" longHair mood={f > SEEYOU ? "happy" : "smile"} />
+          <Kid x={700} y={730} s={1.05} frame={f} mood={f > SEEYOU ? "happy" : "smile"} armUp={ip(f, [SEEYOU, SEEYOU + 18], [0, 1])} />
           <Heart x={960} y={560 + Math.sin(f * 0.1) * 10} s={pop(f, BYE + 50)} />
           <Shizuku
             x={1620}

@@ -3,12 +3,13 @@ import { Face, Mood } from "./Characters";
 import { INK } from "./Things";
 import { CLOUD, fallY, WATER, WATER_DEEP } from "../lib/rain";
 
-/* ---------- くも ---------- */
+/* ---------- くも（もこもこ） ---------- */
 const BLOBS: [number, number, number, number][] = [
-  [0, 34, 175, 58],
-  [-85, 0, 64, 64],
-  [0, -38, 88, 88],
-  [92, 4, 60, 60],
+  [0, 38, 176, 56],
+  [-104, 8, 56, 56],
+  [-50, -36, 68, 68],
+  [28, -50, 82, 82],
+  [106, 2, 60, 60],
 ];
 
 export const Cloud: React.FC<{
@@ -20,24 +21,34 @@ export const Cloud: React.FC<{
   face?: boolean;
   mood?: Mood;
   frame?: number;
-}> = ({ x, y, s = 1, color = CLOUD, opacity = 1, face = false, mood = "smile", frame = 0 }) =>
-  s <= 0 || opacity <= 0 ? null : (
-    <g transform={`translate(${x} ${y}) scale(${s})`} opacity={opacity}>
+}> = ({ x, y, s = 1, color = CLOUD, opacity = 1, face = false, mood = "smile", frame = 0 }) => {
+  if (s <= 0 || opacity <= 0) {
+    return null;
+  }
+  // ふわっと ふくらんだり ちぢんだり
+  const puff = face ? 1 + Math.sin(frame * 0.09) * 0.015 : 1;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s * puff} ${s / puff})`} opacity={opacity}>
       {BLOBS.map(([cx, cy, rx, ry], i) => (
         <ellipse key={`o${i}`} cx={cx} cy={cy} rx={rx + 6} ry={ry + 6} fill={INK} />
       ))}
       {BLOBS.map(([cx, cy, rx, ry], i) => (
         <ellipse key={`f${i}`} cx={cx} cy={cy} rx={rx} ry={ry} fill={color} />
       ))}
+      {/* したの かげ と うえの ひかり */}
+      <ellipse cx={0} cy={70} rx={130} ry={14} fill={INK} opacity={0.05} />
+      <ellipse cx={-2} cy={-98} rx={34} ry={12} fill="#ffffff" opacity={0.55} transform="rotate(-12 -2 -98)" />
+      <ellipse cx={-112} cy={-18} rx={16} ry={9} fill="#ffffff" opacity={0.45} transform="rotate(-30 -112 -18)" />
       {face ? (
-        <g transform="translate(0 12)">
-          <Face r={78} frame={frame} mood={mood} />
+        <g transform="translate(4 14)">
+          <Face r={84} frame={frame} mood={mood} />
         </g>
       ) : null}
     </g>
   );
+};
 
-/* ---------- ちいさな みずの つぶ ---------- */
+/* ---------- ちいさな みずの つぶ（ぷるぷるの たま） ---------- */
 export const Tsubu: React.FC<{
   x: number;
   y: number;
@@ -49,9 +60,15 @@ export const Tsubu: React.FC<{
 }> = ({ x, y, r, opacity = 1, face = false, mood = "smile", frame = 0 }) =>
   r <= 0 || opacity <= 0 ? null : (
     <g transform={`translate(${x} ${y})`} opacity={opacity}>
-      <circle r={r} fill="#bfe6ff" stroke={INK} strokeWidth={Math.max(2.5, r * 0.1)} />
-      <ellipse cx={-r * 0.38} cy={-r * 0.42} rx={r * 0.2} ry={r * 0.28} fill="#fff" opacity={0.85} />
-      {face ? <Face r={r} frame={frame} mood={mood} /> : null}
+      <circle r={r} fill="#bfe6ff" stroke={INK} strokeWidth={Math.max(2.5, r * 0.09)} />
+      <path d={`M ${-r * 0.8} ${r * 0.35} A ${r * 0.88} ${r * 0.88} 0 0 0 ${r * 0.8} ${r * 0.35} A ${r * 1.2} ${r * 1.2} 0 0 1 ${-r * 0.8} ${r * 0.35} Z`} fill="#8fcdf7" opacity={0.7} />
+      <ellipse cx={-r * 0.4} cy={-r * 0.48} rx={r * 0.2} ry={r * 0.3} fill="#fff" opacity={0.9} transform={`rotate(35 ${-r * 0.4} ${-r * 0.48})`} />
+      <circle cx={-r * 0.62} cy={-r * 0.1} r={r * 0.07} fill="#fff" opacity={0.9} />
+      {face ? (
+        <g transform={`translate(0 ${r * 0.1})`}>
+          <Face r={r * 0.95} frame={frame} mood={mood} />
+        </g>
+      ) : null}
     </g>
   );
 
@@ -76,7 +93,9 @@ export const Vapor: React.FC<{ x: number; y: number; r?: number; opacity?: numbe
     />
   );
 
-/* ---------- あめの しずく（かお つき） ---------- */
+/* ---------- あめの しずく（かお つき・ちいさな てと あし） ---------- */
+const SHIZUKU = "M 0 -92 C 10 -56 66 -20 66 30 A 66 62 0 1 1 -66 30 C -66 -20 -10 -56 0 -92 Z";
+
 export const Shizuku: React.FC<{
   x: number;
   y: number;
@@ -87,24 +106,38 @@ export const Shizuku: React.FC<{
   rot?: number;
   color?: string;
   opacity?: number;
-}> = ({ x, y, s, frame = 0, face = true, mood = "smile", rot = 0, color = WATER, opacity = 1 }) =>
-  s <= 0 || opacity <= 0 ? null : (
+}> = ({ x, y, s, frame = 0, face = true, mood = "smile", rot = 0, color = WATER, opacity = 1 }) => {
+  if (s <= 0 || opacity <= 0) {
+    return null;
+  }
+  const wave = Math.sin(frame * 0.2) * 12;
+  return (
     <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`} opacity={opacity}>
-      <path
-        d="M 0 -78 Q 58 -4 58 28 A 58 58 0 1 1 -58 28 Q -58 -4 0 -78 Z"
-        fill={color}
-        stroke={INK}
-        strokeWidth={6}
-        strokeLinejoin="round"
-      />
-      <ellipse cx={-26} cy={-2} rx={9} ry={15} fill="#fff" opacity={0.7} transform="rotate(20 -26 -2)" />
       {face ? (
-        <g transform="translate(0 30)">
-          <Face r={56} frame={frame} mood={mood} />
+        <>
+          {/* あし */}
+          <ellipse cx={-26} cy={92} rx={19} ry={11} fill={WATER_DEEP} stroke={INK} strokeWidth={5} />
+          <ellipse cx={26} cy={92} rx={19} ry={11} fill={WATER_DEEP} stroke={INK} strokeWidth={5} />
+          {/* て */}
+          <path d={`M -60 34 Q -86 ${30 - wave} -92 ${10 - wave}`} stroke={INK} strokeWidth={18} fill="none" strokeLinecap="round" />
+          <path d={`M -60 34 Q -86 ${30 - wave} -92 ${10 - wave}`} stroke={color} strokeWidth={9} fill="none" strokeLinecap="round" />
+          <path d={`M 60 34 Q 86 ${30 + wave} 92 ${10 + wave}`} stroke={INK} strokeWidth={18} fill="none" strokeLinecap="round" />
+          <path d={`M 60 34 Q 86 ${30 + wave} 92 ${10 + wave}`} stroke={color} strokeWidth={9} fill="none" strokeLinecap="round" />
+        </>
+      ) : null}
+      <path d={SHIZUKU} fill={color} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+      {/* したの かげ と ひかり */}
+      <path d="M -58 52 A 64 60 0 0 0 58 52 A 80 70 0 0 1 -58 52 Z" fill={WATER_DEEP} opacity={0.45} />
+      <ellipse cx={-30} cy={-12} rx={10} ry={20} fill="#fff" opacity={0.8} transform="rotate(24 -30 -12)" />
+      <circle cx={-44} cy={18} r={5} fill="#fff" opacity={0.8} />
+      {face ? (
+        <g transform="translate(0 34)">
+          <Face r={62} frame={frame} mood={mood} />
         </g>
       ) : null}
     </g>
   );
+};
 
 /** ふちの ない ちいさな あめつぶ */
 const MiniDrop: React.FC<{ x: number; y: number; s?: number; opacity?: number }> = ({ x, y, s = 1, opacity = 1 }) => (
@@ -170,27 +203,30 @@ export const RainFall: React.FC<{
   );
 };
 
-/* ---------- おひさま ---------- */
+/* ---------- おひさま（さんかくの ひかりが ぴょこぴょこ） ---------- */
 export const Sun: React.FC<{ x: number; y: number; s: number; frame: number }> = ({ x, y, s, frame }) =>
   s <= 0 ? null : (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <g transform={`rotate(${frame * 0.5})`}>
-        {new Array(10).fill(0).map((_, i) => (
-          <line
-            key={i}
-            x1={0}
-            y1={-118}
-            x2={0}
-            y2={-150 - (i % 2) * 14}
-            stroke="#ffb400"
-            strokeWidth={16}
-            strokeLinecap="round"
-            transform={`rotate(${i * 36})`}
-          />
-        ))}
+      <g transform={`rotate(${frame * 0.4})`}>
+        {new Array(12).fill(0).map((_, i) => {
+          const len = 44 + (i % 2) * 16 + Math.sin(frame * 0.15 + i * 1.3) * 6;
+          return (
+            <path
+              key={i}
+              d={`M -17 -108 Q 0 ${-116 - len * 1.2} 0 ${-116 - len} Q 0 ${-116 - len * 1.2} 17 -108 Z`}
+              fill="#ffb627"
+              stroke={INK}
+              strokeWidth={5}
+              strokeLinejoin="round"
+              transform={`rotate(${i * 30})`}
+            />
+          );
+        })}
       </g>
-      <circle r={95} fill="#ffd23f" stroke={INK} strokeWidth={6} />
-      <Face r={95} frame={frame} />
+      <circle r={100} fill="#ffd23f" stroke={INK} strokeWidth={6} />
+      <path d="M -78 44 A 90 90 0 0 0 78 44 A 110 100 0 0 1 -78 44 Z" fill="#ffb627" opacity={0.5} />
+      <ellipse cx={-46} cy={-62} rx={22} ry={11} fill="#fff" opacity={0.6} transform="rotate(-35 -46 -62)" />
+      <Face r={100} frame={frame} mood="happy" />
     </g>
   );
 

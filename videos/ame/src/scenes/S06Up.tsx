@@ -52,7 +52,7 @@ export const S06Up: React.FC = () => {
             amount={ip(f, [WARM + 55, WARM + 110], [0.3, 1])}
           />
           <Sun x={1560} y={440} s={1.0 * sun} frame={f} />
-          <Kid x={330} y={770} s={0.95} frame={f} mood={f > WARM + 60 ? "wow" : "smile"} armUp={ip(f, [RISE + 10, RISE + 30], [0, 0.6])} />
+          <Kid x={330} y={770} s={0.95} frame={f} raincoat mood={f > WARM + 60 ? "wow" : "smile"} armUp={ip(f, [RISE + 10, RISE + 30], [0, 0.6])} />
           <Arrow x1={960} y1={640} x2={960} y2={640 - 250 * pop(f, RISE + 15)} color="#4aa3e8" width={22} />
           <Sfx text="？" x={1250} y={600} start={ASK + 55} end={WARM - 10} size={220} color="#ff8fa3" />
           <Sfx text="ぽかぽか" x={1300} y={720} start={WARM + 30} end={WARM + 110} size={100} color="#ffd23f" rotate={6} />

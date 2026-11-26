@@ -41,7 +41,7 @@ export const S01Intro: React.FC = () => {
             n={26}
             amount={ip(f, [POTSU, RAIN, RAIN + 40], [0.1, 0.2, 1])}
           />
-          <Kid x={960} y={770} s={1.0} frame={f} mood={f < RAIN + 12 ? "wow" : "smile"} armUp={0.05} />
+          <Kid x={960} y={770} s={1.0} frame={f} mood={f < RAIN + 12 ? "wow" : "smile"} armUp={0.05} raincoat />
           <Umbrella x={1030} y={520} s={umbrella} rot={Math.sin(f * 0.07) * 2} />
           <Sfx text="ぽつ" x={520} y={640} start={POTSU} end={POTSU + 40} size={120} color="#bfe6ff" />
           <Sfx text="ぽつ" x={1420} y={700} start={POTSU + 24} end={RAIN + 10} size={120} color="#bfe6ff" rotate={8} />
