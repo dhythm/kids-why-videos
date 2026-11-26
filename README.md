@@ -21,6 +21,7 @@
 | あそぶ じかんは どこに いったの？ | [videos/jikan](videos/jikan) |
 | はなぢは どうして でるの？ | [videos/hanaji](videos/hanaji) |
 | はなくそは どうして できるの？ | [videos/hanakuso](videos/hanakuso) |
+| あめは どうして ふるの？ どこへ いくの？ | [videos/ame](videos/ame) |
 
 ## 使いかた
 
