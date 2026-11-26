@@ -1,6 +1,6 @@
 生成方法: built-in image_gen
 画風の参照: ../bansoko/thumbnail.jpg
-生成元画像: thumbnail.png
+生成元画像: thumbnail.png（リポジトリには 入れて いません）
 YouTube アップロード用: thumbnail.jpg（1280×720）
 
 初回の 生成プロンプト

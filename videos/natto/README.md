@@ -26,7 +26,7 @@
 - ネバネバの いとの たるみ・ふとさ、くさりの ならびは `src/lib/strings.ts`（テスト つき）
 - BGM: Python（numpy）で合成
 - ナレーション: ElevenLabs `eleven_v4`（声: Sameno）。せりふごとに べつべつに 生成し、あたまと おしりの むおんを きって みじかく フェード
-- サムネイル: `thumbnail.png` / `thumbnail.jpg`（1280×720。画像生成で 作成。プロンプトは `thumbnail_prompt.txt`）。Remotion の `Thumbnail` コンポジションは 参照用
+- サムネイル: `thumbnail.jpg`（1280×720。画像生成で 作成。プロンプトは `thumbnail_prompt.txt`）。Remotion の `Thumbnail` コンポジションは 参照用
 
 ## 内容の根拠（おとな向け）
 

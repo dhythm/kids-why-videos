@@ -1,6 +1,6 @@
 生成方法: built-in image_gen
 参照画像: thumbnail.png
-生成画像: thumbnail-youtube.png
+生成画像: thumbnail-youtube.png（リポジトリには 入れて いません）
 YouTubeアップロード用: thumbnail-youtube.jpg（1280×720）
 
 Use case: ads-marketing

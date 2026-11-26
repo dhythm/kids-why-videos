@@ -3,3 +3,6 @@ dist
 out
 .DS_Store
 .env
+
+# サムネイルの 生成元 PNG（重いので 入れない。YouTube 用の JPG だけ コミットする）
+videos/*/thumbnail*.png

@@ -29,7 +29,7 @@
 - きずの ふさがりかた・いろ・いたみの つよさは `src/lib/wound.ts`（テスト つき）
 - BGM: Python（numpy）で合成
 - ナレーション: ElevenLabs `eleven_v4`（声: Sameno）。せりふごとに べつべつに 生成し、あたまと おしりの むおんを きって みじかく フェード
-- サムネイル: 専用イラストの `thumbnail.jpg`（1280×720、YouTube アップロード用）。元画像は `thumbnail.png`、生成プロンプトは `thumbnail_prompt.txt`。Remotion の `Thumbnail` も同じ画像（`public/thumbnail.jpg`）を表示します
+- サムネイル: 専用イラストの `thumbnail.jpg`（1280×720、YouTube アップロード用）。生成プロンプトは `thumbnail_prompt.txt`。Remotion の `Thumbnail` も同じ画像（`public/thumbnail.jpg`）を表示します
 
 ## 内容の根拠（おとな向け）
 

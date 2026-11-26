@@ -4,7 +4,7 @@
 
 - 完成動画: `out/ukabu_shizumu.mp4`
 - 公開用タイトル: **うかぶ？しずむ？ やさいとくだもののふしぎ【こども科学】**（`video_title.txt`）
-- サムネイル: `thumbnail.png`
+- サムネイル: `thumbnail.jpg`（1280×720）
 - サムネイルの生成プロンプト: `thumbnail_prompt.txt`（image_gen で生成）
 - 台本（ナレーション読み・字幕）: `scenes.json`
 - 画面: `src/`

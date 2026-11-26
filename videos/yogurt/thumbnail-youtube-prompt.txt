@@ -1,7 +1,7 @@
 生成方法: built-in image_gen
 内容の参照画像: thumbnail.png
-画風の参照画像: ../tane/thumbnail-youtube.png
-生成画像: thumbnail-youtube.png
+画風の参照画像: ../tane/thumbnail-youtube.png（リポジトリには 入れて いません。いまは thumbnail-youtube.jpg）
+生成画像: thumbnail-youtube.png（リポジトリには 入れて いません）
 YouTubeアップロード用: thumbnail-youtube.jpg（1280×720）
 
 Use case: ads-marketing

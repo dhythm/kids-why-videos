@@ -25,7 +25,7 @@
 - 2D: SVG + React（Remotion）
 - BGM: Python（numpy）で合成
 - ナレーション: ElevenLabs `eleven_v4`（声: Sameno）。せりふごとに べつべつに 生成し、あたまと おしりの むおんを きって みじかく フェード
-- サムネイル: `thumbnail-youtube.png` / `thumbnail-youtube.jpg`（Remotion の `Thumbnail` コンポジションを `remotion still` で書き出した絵を参照画像にして画像生成。プロンプトは `thumbnail-youtube-prompt.txt`）
+- サムネイル: `thumbnail-youtube.jpg`（1280×720）（Remotion の `Thumbnail` コンポジションを `remotion still` で書き出した絵を参照画像にして画像生成。プロンプトは `thumbnail-youtube-prompt.txt`）
 
 ## 必要なもの
 
