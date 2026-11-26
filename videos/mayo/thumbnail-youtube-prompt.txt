@@ -1,0 +1,16 @@
+生成方法: built-in image_gen
+参照画像: videos/natto/thumbnail.jpg（画風）、videos/mayo/thumbnail.png（構図）
+生成画像: thumbnail-youtube.png（リポジトリには 入れて いません。YouTube 用は thumbnail-youtube.jpg）
+YouTubeアップロード用: thumbnail-youtube.jpg
+納品サイズ: 1280×720
+
+Use case: ads-marketing
+Asset type: Finished Japanese YouTube thumbnail for a preschool educational video. Wide landscape, exactly 16:9, 1536x864.
+Primary request: An appealing thumbnail for the video "マヨネーズの いれものは、みずを パンパンに いれても どうして うくの？", about why an empty squeezable mayonnaise bottle still floats even when it is completely filled with water.
+Input images: Image 1 is a STYLE REFERENCE ONLY (polished textured Japanese picture-book gouache illustration, adorable rounded child face, giant rounded Japanese lettering with thick white outline and dark navy drop shadow). Image 2 is a loose COMPOSITION REFERENCE. Create a beautiful richly illustrated new thumbnail, not a flat screenshot.
+Scene: a bright bathroom with pale blue tiles; a white bathtub seen from the side as a cutaway so the clear blue water inside is visible.
+Subject: One curious young Japanese child on the left, short dark brown hair, yellow shirt, peeking over the rim of the bathtub with a delighted astonished expression. In the water on the right: a recognizable soft, squeezable, pale cream-white translucent mayonnaise-style bottle with a plain red cap, completely full of water, floating tilted at the surface with its red cap and a small part of its neck just poking out of the water. Make this floating bottle large and unmistakable, mostly submerged, translucent watery blue inside and pale cream edges, no air pocket, no mayonnaise inside. Below and to the left of it, resting on the bottom of the tub, a clear plastic drink bottle full of water with a small blue cap. A few small bubbles and light rays in the surrounding water, no bubbles inside the bottles. Emphasize the contrast: one bottle floats, one has sunk.
+Composition: The upper 40 percent carries the huge headline, safely inside the frame. The child's expressive face is large at left-middle. The floating mayonnaise bottle is on the right-middle and is the brightest most eye-catching object. Leave the lower-right corner free of critical detail for the YouTube duration overlay. Make the objects large enough to identify at 320px width.
+Text (verbatim): First line "みずが パンパン なのに" in vivid royal blue, second line "なんで うくの？" in vibrant orange. The second line is dominant and extremely bold. Use correct exact Japanese text, rounded extra-bold type, thick white outlines and navy drop shadows. 4 percent safe margins for all text.
+Style: Rich clean hand-painted gouache, gently textured paper, simple strong forms, cheerful curiosity, warm bright highlights; designed for children ages 4–6 and their parents. Match the production quality and character appeal of image 1.
+Constraints: Only the exact title text above. No brand names, no logos, no labels or mascot on the bottles, no watermark, no frame. The mayonnaise bottle is a generic soft teardrop-shaped squeeze bottle with a plain red screw cap. One finished 16:9 thumbnail.

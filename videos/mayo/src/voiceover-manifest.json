@@ -1,0 +1,118 @@
+{
+  "s01_a": {
+    "duration": 5.445215,
+    "hash": "5191a13d7f60"
+  },
+  "s01_b": {
+    "duration": 4.749841,
+    "hash": "2231c4d939fc"
+  },
+  "s01_c": {
+    "duration": 4.253197,
+    "hash": "3ddcaac7e4be"
+  },
+  "s02_a": {
+    "duration": 6.576417,
+    "hash": "88bbed4ead4c"
+  },
+  "s02_b": {
+    "duration": 2.367098,
+    "hash": "29ad3d0cc566"
+  },
+  "s02_c": {
+    "duration": 2.857347,
+    "hash": "19b0acbbeb10"
+  },
+  "s02_d": {
+    "duration": 4.172132,
+    "hash": "a8ed924f64f4"
+  },
+  "s02_e": {
+    "duration": 3.804195,
+    "hash": "a328d9a01f81"
+  },
+  "s02_f": {
+    "duration": 2.523673,
+    "hash": "4a0848054c34"
+  },
+  "s02_g": {
+    "duration": 4.414399,
+    "hash": "5464b2b8f652"
+  },
+  "s03_a": {
+    "duration": 6.152336,
+    "hash": "5db9c46e11e5"
+  },
+  "s03_b": {
+    "duration": 4.67449,
+    "hash": "794ac82b9248"
+  },
+  "s03_c": {
+    "duration": 3.913741,
+    "hash": "bdeff22cd346"
+  },
+  "s04_a": {
+    "duration": 5.082222,
+    "hash": "dd4c5d8a49a6"
+  },
+  "s04_b": {
+    "duration": 4.582109,
+    "hash": "16f845033cf6"
+  },
+  "s05_a": {
+    "duration": 2.654286,
+    "hash": "69739cd10ff6"
+  },
+  "s05_b": {
+    "duration": 2.752086,
+    "hash": "e1fbdbdc5b70"
+  },
+  "s05_c": {
+    "duration": 3.784082,
+    "hash": "ae6ce919e455"
+  },
+  "s05_d": {
+    "duration": 6.977982,
+    "hash": "360ad57ec2e0"
+  },
+  "s06_a": {
+    "duration": 5.816304,
+    "hash": "ff9a7ae79644"
+  },
+  "s06_b": {
+    "duration": 6.015306,
+    "hash": "a0de5dd1c821"
+  },
+  "s06_c": {
+    "duration": 3.69195,
+    "hash": "c8f503b3d02f"
+  },
+  "s06_d": {
+    "duration": 2.883673,
+    "hash": "0c603a070c13"
+  },
+  "s07_a": {
+    "duration": 5.331542,
+    "hash": "2cc7fd93861d"
+  },
+  "s07_b": {
+    "duration": 4.313787,
+    "hash": "c72bef751c2b"
+  },
+  "s07_c": {
+    "duration": 5.328889,
+    "hash": "4726b0a254b6"
+  },
+  "s08_a": {
+    "duration": 8.323288,
+    "hash": "018927c05c9d"
+  },
+  "s08_b": {
+    "duration": 6.536077,
+    "hash": "19eed23b13cf"
+  },
+  "s08_c": {
+    "duration": 0.661383,
+    "hash": "4b1fbc1b6a8d"
+  }
+}

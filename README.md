@@ -20,6 +20,7 @@
 | ばんそうこうは なんで はるの？ | [videos/bansoko](videos/bansoko) |
 | あそぶ じかんは どこに いったの？ | [videos/jikan](videos/jikan) |
 | はなぢは どうして でるの？ | [videos/hanaji](videos/hanaji) |
+| マヨネーズの いれものは、みずを いれても どうして うくの？ | [videos/mayo](videos/mayo) |
 | はなくそは どうして できるの？ | [videos/hanakuso](videos/hanakuso) |
 | あめは どうして ふるの？ どこへ いくの？ | [videos/ame](videos/ame) |
 
