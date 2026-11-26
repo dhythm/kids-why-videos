@@ -1,9 +1,73 @@
 # AGENTS.md
 
+## 動画づくりの はんい
+
+- 動画を つくる ときは、YouTube 用の サムネイルを つくる ところまで やる。
+  たのまれなくても、動画の 書き出しの あとに サムネイルを つくって から おわりに する。
+
+## サムネイル
+
+サムネイルは GPT Image gen（Codex の 内蔵 `image_gen`）で つくる。SVG の `Thumbnail` だけで すませない。
+
+### だれが どう つくるか
+
+- **Codex が 作業する とき**：じぶんの 内蔵 `image_gen` を そのまま つかう。
+  ほかの エージェントや CLI、API キーの いる スクリプトに たのまない。
+- **Claude が 作業する とき**：Codex CLI（`codex exec`）を よびだして、Codex の 内蔵 `image_gen` に つくらせる。
+  `OPENAI_API_KEY` は いらない（Codex の ログインを つかう）。
+
+### おく ファイル（`videos/<なまえ>/`）
+
+- `thumbnail.jpg` — YouTube アップロード用（1280×720）。コミットする 画像は これだけ
+- `thumbnail_prompt.txt` — 生成方法、画風の 参照、プロンプト（調整した ときは その プロンプトも）
+
+生成した ままの PNG（1個 約2MB）は リポジトリに 入れない。JPG に 変換したら 消す（`.gitignore` で `videos/*/thumbnail*.png` を 外して ある）。
+もとの PNG が いる ときは `~/.codex/generated_images/` から とる。
+
+README の サムネイルの 行も あわせて なおす。
+
+### プロンプトの きまり
+
+- 16:9 の よこなが。タイトルは 上半分に 2行、ふとい まるい ひらがな、白い ふちどり。
+  文字は 台本の タイトルと 一字一句 おなじに して、ほかの 文字は 入れない。
+- 画風は、まえの 動画の `thumbnail.jpg` を 参照画像に して そろえる（あたたかい ガッシュの えほん風）。
+- 下半分に、こどもと その 動画の しゅやくを 大きく。スマホの 小さい 表示でも わかる ように する。
+- できあがったら 画像を ひらいて、タイトルの 誤字・文字の 見切れ・手や 顔の くずれを たしかめる。
+  だめなら プロンプトを なおして つくりなおす。
+
+### Claude から Codex CLI を よぶ 手順
+
+```bash
+# プロンプトは ファイルに 書き、標準入力で わたす（さいごの「-」が 標準入力の しるし）
+{ printf '%s\n\n' "Use the built-in image_gen tool exactly once to generate one image from the following prompt, passing the prompt as written. Do not write or edit any files and do not run shell commands. After it is generated, reply with only the saved file path."; cat prompt.txt; } \
+  | codex exec --skip-git-repo-check -s read-only -i ../hanakuso/thumbnail.jpg - 2>&1 | tail -15
+
+# 画像は ~/.codex/generated_images/ に できる。そこから じかに JPG に する（PNG は リポジトリに おかない）
+ffmpeg -v error -y -i ~/.codex/generated_images/<セッション>/<ファイル>.png \
+  -vf "scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720" -q:v 2 thumbnail.jpg
+```
+
+生成は 1〜3分 かかる。タイムアウトは 長め（10分）に する。
+
+### とまらない ための 注意
+
+- **上書きの 確認で とまる**：この 環境の `cp` / `mv` / `rm` は、上書き・削除の まえに 確認を きいて くる ことが ある。
+  エージェントは 答えられないので、そこで ずっと とまる。
+  `\cp -f` / `\mv -f` / `\rm -f` の ように、エイリアスを さけて 強制の オプションを つける。
+  ffmpeg には `-y` を つける。いらない コピーは そもそも 書かない。
+- **`-i` が プロンプトを のみこむ**：`codex exec -i <画像> "プロンプト"` と 書くと、`-i` は 複数の ファイルを とるので、
+  プロンプトまで 画像の パスと して よまれ、「No prompt provided via stdin」で 失敗する。
+  プロンプトは 上の ように 標準入力で わたし、引数の さいごに `-` を おく。
+- **入力まちに しない**：対話に なりうる コマンドは、標準入力を つないだ ままに しない。
+  Codex に プロンプトを わたす とき いがいは `< /dev/null` を つける。
+- **1分 たっても 出力が ない とき**：まつ まえに 出力を よんで、確認の 質問で とまって いないか たしかめる。
+  とまって いたら 止めて、原因を なおして から やりなおす。
+- **Codex に リポジトリを さわらせない**：`-s read-only` で よび、ファイルの コピーや 変換は よんだ がわで やる。
+
 ## コミット
 
 - 動画（`videos/<なまえ>/`）を コミット する ときは、その ディレクトリの 未コミット ファイルを ぜんぶ ふくめる。
-  サムネイル（`thumbnail.jpg` / `thumbnail.png` / `thumbnail_prompt.txt` など）のように、
+  サムネイル（`thumbnail.jpg` / `thumbnail_prompt.txt` など）のように、
   べつの インスタンス（べつの セッション・エージェント）や ユーザーが つくった ファイルでも、
   おなじ 動画の ディレクトリに あれば いっしょに コミット する。
 - べつの 動画の ディレクトリに ある 未コミット ファイルは、たのまれて いなければ ふくめない。
