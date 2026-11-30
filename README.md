@@ -23,6 +23,7 @@
 | マヨネーズの いれものは、みずを いれても どうして うくの？ | [videos/mayo](videos/mayo) |
 | はなくそは どうして できるの？ | [videos/hanakuso](videos/hanakuso) |
 | あめは どうして ふるの？ どこへ いくの？ | [videos/ame](videos/ame) |
+| ふゆは どうして てが カサカサ するの？ | [videos/kansou](videos/kansou) |
 
 ## 使いかた
 

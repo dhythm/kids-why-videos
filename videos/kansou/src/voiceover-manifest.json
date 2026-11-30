@@ -1,0 +1,98 @@
+{
+  "s01_a": {
+    "duration": 5.422562,
+    "hash": "8c38d7331270"
+  },
+  "s01_b": {
+    "duration": 4.795624,
+    "hash": "c4a9976fa5c4"
+  },
+  "s01_c": {
+    "duration": 3.595442,
+    "hash": "4905d391cb03"
+  },
+  "s02_a": {
+    "duration": 3.616825,
+    "hash": "d80df6b2cce7"
+  },
+  "s02_b": {
+    "duration": 6.829025,
+    "hash": "5fda26e68f8e"
+  },
+  "s02_c": {
+    "duration": 5.222608,
+    "hash": "595a3cdea732"
+  },
+  "s03_a": {
+    "duration": 3.328821,
+    "hash": "9f825bb0797e"
+  },
+  "s03_b": {
+    "duration": 6.001587,
+    "hash": "41e1e9d63f20"
+  },
+  "s03_c": {
+    "duration": 4.107596,
+    "hash": "7cefbc447e8f"
+  },
+  "s04_a": {
+    "duration": 4.7061,
+    "hash": "70d39a61081f"
+  },
+  "s04_b": {
+    "duration": 3.385601,
+    "hash": "390dee7edad9"
+  },
+  "s05_a": {
+    "duration": 4.259025,
+    "hash": "dff31e272126"
+  },
+  "s05_b": {
+    "duration": 5.413605,
+    "hash": "37ae642a4c3f"
+  },
+  "s05_c": {
+    "duration": 4.244898,
+    "hash": "2daa567b8e21"
+  },
+  "s06_a": {
+    "duration": 4.535556,
+    "hash": "28474608d5be"
+  },
+  "s06_b": {
+    "duration": 5.540272,
+    "hash": "04da56d07568"
+  },
+  "s06_c": {
+    "duration": 5.4278,
+    "hash": "a96bc1e41e8f"
+  },
+  "s07_a": {
+    "duration": 5.000317,
+    "hash": "7fa9d59c3409"
+  },
+  "s07_b": {
+    "duration": 3.560544,
+    "hash": "034ad0ee156b"
+  },
+  "s07_c": {
+    "duration": 4.17254,
+    "hash": "3fb510d47b80"
+  },
+  "s07_d": {
+    "duration": 4.152857,
+    "hash": "554859225b0e"
+  },
+  "s08_a": {
+    "duration": 3.773311,
+    "hash": "91b4e1de9879"
+  },
+  "s08_b": {
+    "duration": 3.130408,
+    "hash": "a74450337763"
+  },
+  "s08_c": {
+    "duration": 3.527755,
+    "hash": "a049cf55f094"
+  }
+}
