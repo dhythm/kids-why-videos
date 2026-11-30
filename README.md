@@ -24,6 +24,7 @@
 | はなくそは どうして できるの？ | [videos/hanakuso](videos/hanakuso) |
 | あめは どうして ふるの？ どこへ いくの？ | [videos/ame](videos/ame) |
 | ふゆは どうして てが カサカサ するの？ | [videos/kansou](videos/kansou) |
+| うどんは なんで のびるの？ | [videos/udon](videos/udon) |
 
 ## 使いかた
 
