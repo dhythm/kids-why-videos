@@ -1,5 +1,25 @@
 # AGENTS.md
 
+## 共通制作テクニック（グローバルスキル）
+
+動画・MV制作の 一般的な 手順・演出・実装・検証 テクニックは、グローバルスキル **`video-craft`**
+（[dhythm/video-craft-skills](https://github.com/dhythm/video-craft-skills)）を 参照する こと。
+
+- Antigravity: `~/.gemini/config/skills/video-craft/SKILL.md`
+- Claude Code: `~/.claude/skills/video-craft/SKILL.md`
+- Codex / Open Agents: `~/.agents/skills/video-craft/SKILL.md`
+
+スキルが 見つからない ときは、video-craft-skills を clone して `./install.sh` を 実行すると、
+上の 各パスへ シンボリックリンクが つくられる。
+
+```bash
+git clone https://github.com/dhythm/video-craft-skills.git
+cd video-craft-skills && ./install.sh
+```
+
+この リポジトリの AGENTS.md には、シリーズ 固有の ルール（コミットの まとめかた など）
+だけを 書く。スキルの 内容と ぶつかる ときは、この AGENTS.md を 優先する。
+
 ## 動画づくりの はんい
 
 - 動画を つくる ときは、YouTube 用の サムネイルを つくる ところまで やる。
