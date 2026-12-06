@@ -25,6 +25,7 @@
 | あめは どうして ふるの？ どこへ いくの？ | [videos/ame](videos/ame) |
 | ふゆは どうして てが カサカサ するの？ | [videos/kansou](videos/kansou) |
 | うどんは なんで のびるの？ | [videos/udon](videos/udon) |
+| おすもうさんと おふろに はいると、どうして おゆが あふれるの？ | [videos/ofuro](videos/ofuro) |
 
 ## 使いかた
 
