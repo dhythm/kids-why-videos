@@ -26,6 +26,7 @@
 | ふゆは どうして てが カサカサ するの？ | [videos/kansou](videos/kansou) |
 | うどんは なんで のびるの？ | [videos/udon](videos/udon) |
 | おすもうさんと おふろに はいると、どうして おゆが あふれるの？ | [videos/ofuro](videos/ofuro) |
+| おはかって なあに？ | [videos/ohaka](videos/ohaka) |
 
 ## 使いかた
 
