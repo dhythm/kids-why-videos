@@ -13,7 +13,7 @@ const MomHair: React.FC<{ back?: boolean }> = ({ back }) =>
   back ? (
     // かたまで とどく ながい かみ（あたまの うしろ）
     <path
-      d="M -96 -40 Q -122 60 -112 130 Q -100 158 -60 150 L 60 150 Q 100 158 112 130 Q 122 60 96 -40 Z"
+      d="M -94 -30 Q -126 50 -112 112 Q -104 140 -76 134 Q -60 128 -58 108 Q -54 92 -40 84 L 40 84 Q 54 92 58 108 Q 60 128 76 134 Q 104 140 112 112 Q 126 50 94 -30 Z"
       fill={LOOK.mom.hair}
       stroke={INK}
       strokeWidth={5}
@@ -22,7 +22,7 @@ const MomHair: React.FC<{ back?: boolean }> = ({ back }) =>
   ) : (
     <g>
     <path
-      d="M -94 -8 Q -104 -122 0 -118 Q 104 -122 94 -8 Q 84 -54 50 -72 Q 10 -48 -36 -74 Q -76 -56 -94 -8 Z"
+      d="M -95 -4 Q -108 -116 0 -110 Q 108 -116 95 -4 Q 88 -50 56 -70 Q 4 -44 -50 -52 Q -82 -44 -95 -4 Z"
       fill={LOOK.mom.hair}
       stroke={INK}
       strokeWidth={5}
@@ -106,6 +106,8 @@ export const Adult: React.FC<{
           <Arm d={1} rot={-10 - wave * 140 + waveRot - lift * 112} />
         </>
       )}
+      {/* くび（おかあさんは かみの すきまから みえる。からだの うしろに おく） */}
+      {who === "mom" ? <rect x={-22} y={-236} width={44} height={70} fill={SKIN} stroke={INK} strokeWidth={5} /> : null}
       {/* からだ */}
       {who === "mom" ? (
         <path
