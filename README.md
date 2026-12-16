@@ -27,6 +27,7 @@
 | うどんは なんで のびるの？ | [videos/udon](videos/udon) |
 | おすもうさんと おふろに はいると、どうして おゆが あふれるの？ | [videos/ofuro](videos/ofuro) |
 | ミミズって どんな いきもの？ | [videos/mimizu](videos/mimizu) |
+| あかちゃんは おなかの なかで どうやって おおきく なるの？ | [videos/akachan](videos/akachan) |
 
 ## 使いかた
 
