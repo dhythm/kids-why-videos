@@ -4,5 +4,9 @@ out
 .DS_Store
 .env
 
+# YouTube の投稿先とローカルの OAuth 設定
+/youtube-upload.json
+/client_secret*.json
+
 # サムネイルの 生成元 PNG（重いので 入れない。YouTube 用の JPG だけ コミットする）
 videos/*/thumbnail*.png

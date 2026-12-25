@@ -45,3 +45,16 @@ npm test                                   # 全部の動画の テスト
 動画ごとに Remotion の バージョンが ちがっても、npm workspaces が それぞれに あわせて 入れます。
 
 それぞれの 動画は、もとの リポジトリから コミット履歴ごと 取りこんでいます（`git subtree`）。
+
+## YouTube への投稿
+
+Codex に「`$youtube-upload` で `videos/udon` の完成版とサムネイルを投稿前にプレビューして」と頼めます。
+プレビューでは YouTube に送信しません。投稿には Google の認証が必要です。
+
+別の Mac で使うときは、Node.js 24.2 以降で次のコマンドを実行し、
+[初回設定](.agents/skills/youtube-upload/references/setup.md) に沿って投稿先を指定します。
+ルートの `youtube-upload.json` は Git 管理外です。認証用の JSON はリポジトリの外に保存してください。
+
+```bash
+npm ci --prefix .agents/skills/youtube-upload --omit=dev --ignore-scripts
+```
