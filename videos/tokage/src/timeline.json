@@ -1,0 +1,228 @@
+{
+ "fps": 24,
+ "duration": 107.79166666666667,
+ "shots": [
+  {
+   "id": "garden",
+   "start": 0,
+   "duration": 10.333333333333334
+  },
+  {
+   "id": "bird",
+   "start": 10.333333333333334,
+   "duration": 7.291666666666667
+  },
+  {
+   "id": "snap",
+   "start": 17.625,
+   "duration": 4.666666666666667
+  },
+  {
+   "id": "title",
+   "start": 22.291666666666668,
+   "duration": 5.958333333333333
+  },
+  {
+   "id": "trick",
+   "start": 28.25,
+   "duration": 10.5
+  },
+  {
+   "id": "hide",
+   "start": 38.75,
+   "duration": 5.333333333333333
+  },
+  {
+   "id": "inside",
+   "start": 44.083333333333336,
+   "duration": 17.375
+  },
+  {
+   "id": "grow",
+   "start": 61.458333333333336,
+   "duration": 11.666666666666666
+  },
+  {
+   "id": "newtail",
+   "start": 73.125,
+   "duration": 9.25
+  },
+  {
+   "id": "balance",
+   "start": 82.375,
+   "duration": 7.458333333333333
+  },
+  {
+   "id": "gentle",
+   "start": 89.83333333333333,
+   "duration": 5.625
+  },
+  {
+   "id": "goodbye",
+   "start": 95.45833333333333,
+   "duration": 12.333333333333334
+  }
+ ],
+ "lines": [
+  {
+   "id": "a01",
+   "shot": "garden",
+   "who": "narrator",
+   "text": "ぽかぽか おにわ。ちょろちょろ、ちょろちょろ。",
+   "start": 1.4166666666666667,
+   "duration": 3.72644
+  },
+  {
+   "id": "a02",
+   "shot": "garden",
+   "who": "girl",
+   "text": "あっ、トカゲさん！ あおい しっぽ、きれいだね。",
+   "start": 5.875,
+   "duration": 3.540045
+  },
+  {
+   "id": "b01",
+   "shot": "bird",
+   "who": "narrator",
+   "text": "あれれ？ おなか ぺこぺこの とりさんが、やって きた！",
+   "start": 10.833333333333334,
+   "duration": 3.959138
+  },
+  {
+   "id": "b02",
+   "shot": "bird",
+   "who": "narrator",
+   "text": "トカゲさん、あぶなーい！",
+   "start": 15.208333333333334,
+   "duration": 1.884354
+  },
+  {
+   "id": "b03",
+   "shot": "snap",
+   "who": "narrator",
+   "text": "ぷちん！ しっぽが、きれちゃった！",
+   "start": 18.333333333333332,
+   "duration": 2.947574
+  },
+  {
+   "id": "c01",
+   "shot": "title",
+   "who": "girl",
+   "text": "ええーっ！ トカゲの しっぽは、どうして きれても、へいきなの？",
+   "start": 22.625,
+   "duration": 4.289637
+  },
+  {
+   "id": "d01",
+   "shot": "trick",
+   "who": "narrator",
+   "text": "みて みて。きれた しっぽが、くねくね、ぴょんぴょん！",
+   "start": 28.666666666666668,
+   "duration": 3.857392
+  },
+  {
+   "id": "d02",
+   "shot": "trick",
+   "who": "narrator",
+   "text": "とりさんが びっくり して いる あいだに、トカゲさんは、すたこら さっさ！",
+   "start": 33.25,
+   "duration": 4.679297
+  },
+  {
+   "id": "d03",
+   "shot": "hide",
+   "who": "narrator",
+   "text": "しっぽを きるのは、にげる ための、ひみつの わざなんだ。",
+   "start": 39.375,
+   "duration": 3.68093
+  },
+  {
+   "id": "e01",
+   "shot": "inside",
+   "who": "girl",
+   "text": "でも、ちは でないの？",
+   "start": 44.5,
+   "duration": 1.654558
+  },
+  {
+   "id": "e02",
+   "shot": "inside",
+   "who": "narrator",
+   "text": "しっぽの なかを、のぞいて みよう。ほねに、きれる ところが、はじめから あるんだよ。",
+   "start": 46.791666666666664,
+   "duration": 5.837982
+  },
+  {
+   "id": "e03",
+   "shot": "inside",
+   "who": "narrator",
+   "text": "ぷちんと きれると、きんにくが、ぎゅーっ！ だから、ちは ほとんど でないんだ。",
+   "start": 53.833333333333336,
+   "duration": 5.999864
+  },
+  {
+   "id": "f01",
+   "shot": "grow",
+   "who": "narrator",
+   "text": "それから、まいにち すこしずつ。にょき、にょき、にょき！",
+   "start": 61.958333333333336,
+   "duration": 5.729048
+  },
+  {
+   "id": "f02",
+   "shot": "grow",
+   "who": "narrator",
+   "text": "なんかげつも かけて、あたらしい しっぽが、はえて くるよ。",
+   "start": 68.625,
+   "duration": 3.677528
+  },
+  {
+   "id": "f03",
+   "shot": "newtail",
+   "who": "girl",
+   "text": "あれ？ いろが ちがうよ。",
+   "start": 73.75,
+   "duration": 1.801814
+  },
+  {
+   "id": "f04",
+   "shot": "newtail",
+   "who": "narrator",
+   "text": "そうなの。あたらしい しっぽは、いろも かたちも、まえとは すこし ちがうんだ。",
+   "start": 76.08333333333333,
+   "duration": 5.450227
+  },
+  {
+   "id": "g01",
+   "shot": "balance",
+   "who": "narrator",
+   "text": "しっぽは、えいようを ためたり、バランスを とったり。ほんとうは、とっても だいじ。",
+   "start": 82.875,
+   "duration": 6.050703
+  },
+  {
+   "id": "g02",
+   "shot": "gentle",
+   "who": "narrator",
+   "text": "だから、ひっぱらないで、そーっと みて あげてね。",
+   "start": 90.25,
+   "duration": 4.074762
+  },
+  {
+   "id": "h01",
+   "shot": "goodbye",
+   "who": "girl",
+   "text": "トカゲさん、しっぽ、はえて きて よかったね！",
+   "start": 96.08333333333333,
+   "duration": 3.335782
+  },
+  {
+   "id": "h02",
+   "shot": "goodbye",
+   "who": "narrator",
+   "text": "しっぽで いのちを まもる、トカゲさん。すごいね！ またね！",
+   "start": 99.95833333333333,
+   "duration": 4.995102
+  }
+ ]
+}

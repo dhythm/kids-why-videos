@@ -1,0 +1,15 @@
+生成方法: Codex CLI（codex exec）の built-in image_gen
+参照画像（-i で 添付）: ../santa/thumbnail.jpg（こうずと フェルトの しつかんの さんこう）、この 動画の 7.0びょうと 18.3びょうの コマ（にんぎょうの すがた）
+画風: 動画に あわせて フェルト人形
+YouTube アップロード用: thumbnail.jpg（1280×720）
+
+A 16:9 landscape YouTube thumbnail for a Japanese picture-book style video for 4-year-old children. The look is a real handmade needle-felt puppet stop-motion film: fuzzy wool characters, soft knitted textures, miniature garden set, bright sunny warm lighting, shallow depth of field.
+
+Reference images: the 1st image is the previous thumbnail of the series: use it ONLY for the layout idea (huge two-line rounded felt title in the upper half, big characters in the lower half) and the quality of the felt. The 2nd and 3rd images are frames of this film: match the character designs, felt material and colors (the little girl with brown yarn hair and bangs, pink flower hair clip, pink knit dress; the brown baby lizard with golden yellow stripes, cream belly, big round eyes, pink cheeks and a vivid BLUE tail; the detached blue tail with a small soft pink felt end).
+
+Title text in the upper half, exactly two lines, in very thick rounded Japanese letters that look like colorful felt cut-outs (red, orange, green, blue, pink) with a thick cream-white outline and soft shadow, perfectly legible:
+Line 1: トカゲの しっぽは
+Line 2: どうして きれても へいきなの？
+The characters must be exactly these, spelled correctly: katakana トカゲ then hiragana の しっぽは (with small っ and ぽ); second line all hiragana, ending with a full-width question mark. No other text, letters, numbers, logos or watermark anywhere.
+
+Lower half: on the right, the cute brown striped lizard in large close-up, turned toward the camera, cheerful and proud smile, its body ending in a short blue stump with a soft pink felt end. In the center, the separate bright blue tail hopping in the air by itself in a playful S-curve, with small yellow felt motion marks around it. On the left, the little girl in close-up, surprised and curious, sparkling eyes, open mouth, both round mitten hands raised. Background: green felt lawn, white picket fence, felt flowers, blue sky with cotton clouds, softly blurred. Friendly and funny, not scary: no blood, no wound, no bones. Characters are large so it reads at small phone size. Faces fully visible, not covered by the title. Hands are simple round felt mittens without fingers. Keep all text and faces at least 5% away from the edges and the bottom right corner free of important details.

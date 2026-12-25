@@ -29,6 +29,7 @@
 | ミミズって どんな いきもの？ | [videos/mimizu](videos/mimizu) |
 | あかちゃんは おなかの なかで どうやって おおきく なるの？ | [videos/akachan](videos/akachan) |
 | サンタさんは どこから くるの？ | [videos/santa](videos/santa) |
+| トカゲの しっぽは どうして きれても へいきなの？ | [videos/tokage](videos/tokage) |
 | カバは なんで しっぽを ふりながら うんちを するの？ | [videos/kaba](videos/kaba) |
 
 ## 使いかた
