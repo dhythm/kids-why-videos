@@ -1,0 +1,321 @@
+{
+ "fps": 24,
+ "duration": 156.29166666666666,
+ "shots": [
+  {
+   "id": "window",
+   "start": 0,
+   "duration": 16.541666666666668
+  },
+  {
+   "id": "town",
+   "start": 16.541666666666668,
+   "duration": 5.75
+  },
+  {
+   "id": "globe",
+   "start": 22.291666666666668,
+   "duration": 12.75
+  },
+  {
+   "id": "forest",
+   "start": 35.041666666666664,
+   "duration": 15.916666666666666
+  },
+  {
+   "id": "aurora",
+   "start": 50.958333333333336,
+   "duration": 7.875
+  },
+  {
+   "id": "mountain",
+   "start": 58.833333333333336,
+   "duration": 15.125
+  },
+  {
+   "id": "voices",
+   "start": 73.95833333333333,
+   "duration": 9.666666666666666
+  },
+  {
+   "id": "cabin",
+   "start": 83.625,
+   "duration": 15.333333333333334
+  },
+  {
+   "id": "yard",
+   "start": 98.95833333333333,
+   "duration": 8.375
+  },
+  {
+   "id": "flight",
+   "start": 107.33333333333333,
+   "duration": 11.916666666666666
+  },
+  {
+   "id": "night",
+   "start": 119.25,
+   "duration": 7.208333333333333
+  },
+  {
+   "id": "morning",
+   "start": 126.45833333333333,
+   "duration": 19
+  },
+  {
+   "id": "goodbye",
+   "start": 145.45833333333334,
+   "duration": 10.833333333333334
+  }
+ ],
+ "lines": [
+  {
+   "id": "a01",
+   "shot": "window",
+   "who": "narrator",
+   "text": "クリスマスの よる。おそとは、ゆきが しんしん。",
+   "start": 1.625,
+   "duration": 4.588163
+  },
+  {
+   "id": "a02",
+   "shot": "window",
+   "who": "girl",
+   "text": "ねえ、サンタさん。サンタさんは、どこから くるの？",
+   "start": 6.75,
+   "duration": 3.491655
+  },
+  {
+   "id": "a03",
+   "shot": "window",
+   "who": "narrator",
+   "text": "あれれ？ こえが、ちいさな ほしに なったよ。",
+   "start": 11.75,
+   "duration": 3.85449
+  },
+  {
+   "id": "b01",
+   "shot": "town",
+   "who": "narrator",
+   "text": "ふわふわ、きらきら。ほしさん、どこへ いくの？",
+   "start": 17.166666666666668,
+   "duration": 4.201179
+  },
+  {
+   "id": "c01",
+   "shot": "globe",
+   "who": "narrator",
+   "text": "ひろい うみを こえて、おおきな もりを こえて。きたへ、きたへ。",
+   "start": 22.791666666666668,
+   "duration": 5.271723
+  },
+  {
+   "id": "c02",
+   "shot": "globe",
+   "who": "narrator",
+   "text": "ついたよ！ ここは、フィンランド。とっても さむい、きたの くに。",
+   "start": 28.583333333333332,
+   "duration": 5.331655
+  },
+  {
+   "id": "d01",
+   "shot": "forest",
+   "who": "narrator",
+   "text": "わあ、ゆき、もっこもこ！ トナカイさんも いるよ。",
+   "start": 35.958333333333336,
+   "duration": 4.378027
+  },
+  {
+   "id": "d02",
+   "shot": "forest",
+   "who": "narrator",
+   "text": "くん、くん、くん。は、は、はっくしょーん！",
+   "start": 40.875,
+   "duration": 4.440658
+  },
+  {
+   "id": "d03",
+   "shot": "forest",
+   "who": "narrator",
+   "text": "あはは！ ゆきだるまに なっちゃった。",
+   "start": 47.041666666666664,
+   "duration": 2.979388
+  },
+  {
+   "id": "e01",
+   "shot": "aurora",
+   "who": "narrator",
+   "text": "みて。おそらに、ひかりの カーテン。オーロラって いうんだよ。",
+   "start": 51.958333333333336,
+   "duration": 5.274263
+  },
+  {
+   "id": "f01",
+   "shot": "mountain",
+   "who": "narrator",
+   "text": "あっ！ あの おやま、おみみが ある！",
+   "start": 59.75,
+   "duration": 2.6139
+  },
+  {
+   "id": "f02",
+   "shot": "mountain",
+   "who": "narrator",
+   "text": "おやまの なまえは、コルヴァトゥントゥリ。『みみの やま』って いう いみなんだって。",
+   "start": 63.5,
+   "duration": 5.317687
+  },
+  {
+   "id": "f03",
+   "shot": "mountain",
+   "who": "narrator",
+   "text": "サンタさんは、この みみの やまに、すんで いるんだって。",
+   "start": 69.33333333333333,
+   "duration": 3.813696
+  },
+  {
+   "id": "g01",
+   "shot": "voices",
+   "who": "girl",
+   "text": "どうして、おみみなの？",
+   "start": 74.375,
+   "duration": 1.696508
+  },
+  {
+   "id": "g02",
+   "shot": "voices",
+   "who": "narrator",
+   "text": "それはね、せかいじゅうの こどもたちの こえが、よーく きこえる ように。",
+   "start": 76.58333333333333,
+   "duration": 5.018073
+  },
+  {
+   "id": "h01",
+   "shot": "cabin",
+   "who": "narrator",
+   "text": "ほしさんが、サンタさんの おみみに、ちょこん。",
+   "start": 84.625,
+   "duration": 3.286327
+  },
+  {
+   "id": "h02",
+   "shot": "cabin",
+   "who": "echo",
+   "text": "サンタさんは、どこから くるの？",
+   "start": 88.625,
+   "duration": 3.090522
+  },
+  {
+   "id": "h03",
+   "shot": "cabin",
+   "who": "santa",
+   "text": "ほっほっほー！ ここだよ。フィンランドの、みみの やまから、いくんだよ。",
+   "start": 92.33333333333333,
+   "duration": 5.584739
+  },
+  {
+   "id": "i01",
+   "shot": "yard",
+   "who": "narrator",
+   "text": "こびとさんが プレゼントを つんで、トナカイさんも、じゅんび よし！",
+   "start": 99.45833333333333,
+   "duration": 4.570204
+  },
+  {
+   "id": "i02",
+   "shot": "yard",
+   "who": "santa",
+   "text": "さあ、しゅっぱつだー！",
+   "start": 104.54166666666667,
+   "duration": 1.684059
+  },
+  {
+   "id": "j01",
+   "shot": "flight",
+   "who": "narrator",
+   "text": "もりを こえて、うみを こえて。とおい とおい フィンランドから、",
+   "start": 109.16666666666667,
+   "duration": 5.036893
+  },
+  {
+   "id": "j02",
+   "shot": "flight",
+   "who": "narrator",
+   "text": "きみの ところまで、きて くれるんだよ。",
+   "start": 114.70833333333333,
+   "duration": 2.316893
+  },
+  {
+   "id": "k01",
+   "shot": "night",
+   "who": "narrator",
+   "text": "しーっ。ぐっすり、おやすみ。",
+   "start": 120.25,
+   "duration": 2.877846
+  },
+  {
+   "id": "k02",
+   "shot": "night",
+   "who": "santa",
+   "text": "メリークリスマス。",
+   "start": 123.66666666666667,
+   "duration": 1.278481
+  },
+  {
+   "id": "l01",
+   "shot": "morning",
+   "who": "girl",
+   "text": "わあ！ サンタさん、フィンランドから きて くれたんだ！",
+   "start": 127.375,
+   "duration": 3.701474
+  },
+  {
+   "id": "l02",
+   "shot": "morning",
+   "who": "narrator",
+   "text": "フィンランドの ことばで、メリークリスマスは、",
+   "start": 131.58333333333334,
+   "duration": 2.939184
+  },
+  {
+   "id": "l02b",
+   "shot": "morning",
+   "who": "narrator",
+   "text": "ヒュヴァー、ヨウルア。",
+   "start": 134.66666666666666,
+   "duration": 1.729546
+  },
+  {
+   "id": "l03",
+   "shot": "morning",
+   "who": "narrator",
+   "text": "サンタさんに きこえる ように、いっしょに いって みよう。せーの！",
+   "start": 137.20833333333334,
+   "duration": 4.270907
+  },
+  {
+   "id": "l04",
+   "shot": "morning",
+   "who": "girl",
+   "text": "ヒュヴァー・ヨウルア！",
+   "start": 141.79166666666666,
+   "duration": 1.746236
+  },
+  {
+   "id": "m01",
+   "shot": "goodbye",
+   "who": "santa",
+   "text": "ほっほっほー！ ちゃんと きこえたよ。",
+   "start": 146.08333333333334,
+   "duration": 3.212177
+  },
+  {
+   "id": "m02",
+   "shot": "goodbye",
+   "who": "narrator",
+   "text": "きみの こえも、きっと とどいて いるよ。またね！",
+   "start": 149.83333333333334,
+   "duration": 3.23483
+  }
+ ]
+}

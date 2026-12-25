@@ -28,6 +28,7 @@
 | おすもうさんと おふろに はいると、どうして おゆが あふれるの？ | [videos/ofuro](videos/ofuro) |
 | ミミズって どんな いきもの？ | [videos/mimizu](videos/mimizu) |
 | あかちゃんは おなかの なかで どうやって おおきく なるの？ | [videos/akachan](videos/akachan) |
+| サンタさんは どこから くるの？ | [videos/santa](videos/santa) |
 
 ## 使いかた
 
