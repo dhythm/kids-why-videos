@@ -1,0 +1,15 @@
+生成方法: Codex CLI（codex exec）の built-in image_gen
+参照画像（-i で 添付）: ../santa/thumbnail.jpg（こうずと もじの さんこう）、この 動画の sign と title の コマ（にんぎょうの すがた）
+画風: 動画に あわせて フェルト人形
+YouTube アップロード用: thumbnail.jpg（1280×720）
+
+A 16:9 landscape YouTube thumbnail for a Japanese educational video for 4-year-old children. The look is a real handmade needle-felt puppet stop-motion film: fuzzy wool characters, soft textures, miniature savanna set, bright sunny light, shallow depth of field, funny and cheerful mood.
+
+Reference images: the 1st image is the previous thumbnail of the series: use it ONLY for the layout idea and the lettering style (huge two-line rounded felt title in the upper half, big characters in the lower half). The 2nd and 3rd images are frames of this film: match the character designs, felt material and colors (the chubby mauve-gray hippo with a big pink muzzle and pink cheeks; the little girl with dark brown hair and bangs, pink flower hair clip, pink dress; the smiling brown swirl poop character; the small yellow bird).
+
+Title text in the upper half, exactly two lines, in very thick rounded Japanese letters that look like colorful felt cut-outs (red and orange on line 1; blue, green and pink on line 2) with a thick cream-white outline and soft shadow, perfectly legible:
+Line 1: カバは なんで しっぽを
+Line 2: ふりながら うんちを するの？
+The characters must be exactly these, spelled correctly: katakana カバ, then hiragana. No other text, letters, numbers, logos or watermark anywhere.
+
+Lower half: in the center-left, the big hippo seen from behind at a three-quarter angle, its round bottom toward the viewer, looking back over its shoulder with a proud happy smile; its short flat pink-tipped tail is swishing fast from side to side with cute motion lines, and small round brown felt pellets fly out in an arc to both sides. On the right, the little girl in close-up under a yellow and orange umbrella, wide sparkling eyes and open laughing mouth, surprised and delighted. One small smiling brown swirl poop character sits in the grass in the foreground. Background: blue sky, soft clouds, two flat-topped acacia trees, a blue river. Cute and clean, not gross. Characters are large so it reads at small phone size. Faces fully visible, not covered by the title or by flying pellets. Hands are simple round felt mittens without fingers. Keep all text and faces at least 5% away from the edges and the bottom right corner free of important details.

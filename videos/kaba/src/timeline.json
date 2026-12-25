@@ -1,0 +1,257 @@
+{
+ "fps": 24,
+ "duration": 112.33333333333333,
+ "shots": [
+  {
+   "id": "river",
+   "start": 0,
+   "duration": 10.625
+  },
+  {
+   "id": "turn",
+   "start": 10.625,
+   "duration": 4.666666666666667
+  },
+  {
+   "id": "spin",
+   "start": 15.291666666666666,
+   "duration": 6.291666666666667
+  },
+  {
+   "id": "title",
+   "start": 21.583333333333332,
+   "duration": 5.5
+  },
+  {
+   "id": "slow",
+   "start": 27.083333333333332,
+   "duration": 15.333333333333334
+  },
+  {
+   "id": "why",
+   "start": 42.416666666666664,
+   "duration": 11.541666666666666
+  },
+  {
+   "id": "visitor",
+   "start": 53.958333333333336,
+   "duration": 10.333333333333334
+  },
+  {
+   "id": "voice",
+   "start": 64.29166666666667,
+   "duration": 9.833333333333334
+  },
+  {
+   "id": "name",
+   "start": 74.125,
+   "duration": 4.208333333333333
+  },
+  {
+   "id": "sign",
+   "start": 78.33333333333333,
+   "duration": 5.291666666666667
+  },
+  {
+   "id": "fish",
+   "start": 83.625,
+   "duration": 6.541666666666667
+  },
+  {
+   "id": "toilet",
+   "start": 90.16666666666667,
+   "duration": 12.041666666666666
+  },
+  {
+   "id": "goodbye",
+   "start": 102.20833333333333,
+   "duration": 10.125
+  }
+ ],
+ "lines": [
+  {
+   "id": "a01",
+   "shot": "river",
+   "who": "narrator",
+   "text": "ひろーい かわに、おみみが ぴこぴこ。だれかな？",
+   "start": 1.8333333333333333,
+   "duration": 4.403515
+  },
+  {
+   "id": "a02",
+   "shot": "river",
+   "who": "narrator",
+   "text": "ざばーっ！ カバさんだ！",
+   "start": 7.166666666666667,
+   "duration": 2.132971
+  },
+  {
+   "id": "b01",
+   "shot": "turn",
+   "who": "narrator",
+   "text": "あれれ？ くるりと、おしりを むけたよ。",
+   "start": 11.125,
+   "duration": 3.232245
+  },
+  {
+   "id": "b02",
+   "shot": "spin",
+   "who": "narrator",
+   "text": "ぶるぶるぶるぶるー！ うわあ、うんちが とんで きたー！",
+   "start": 15.666666666666666,
+   "duration": 4.606281
+  },
+  {
+   "id": "c01",
+   "shot": "title",
+   "who": "girl",
+   "text": "カバは なんで、しっぽを ふりながら うんちを するの？",
+   "start": 22.291666666666668,
+   "duration": 3.276054
+  },
+  {
+   "id": "d01",
+   "shot": "slow",
+   "who": "narrator",
+   "text": "ゆっくり みて みよう。カバの しっぽは、みじかくて、ぺったんこ。",
+   "start": 27.583333333333332,
+   "duration": 5.357483
+  },
+  {
+   "id": "d02",
+   "shot": "slow",
+   "who": "narrator",
+   "text": "みぎ、ひだり、みぎ、ひだり。",
+   "start": 33.541666666666664,
+   "duration": 3.003379
+  },
+  {
+   "id": "d03",
+   "shot": "slow",
+   "who": "narrator",
+   "text": "うちわみたいに ぱたぱた して、うんちを まきちらすんだ。",
+   "start": 37.083333333333336,
+   "duration": 4.22771
+  },
+  {
+   "id": "e01",
+   "shot": "why",
+   "who": "girl",
+   "text": "ええーっ！ どうして、まきちらすの？",
+   "start": 42.833333333333336,
+   "duration": 2.720703
+  },
+  {
+   "id": "e02",
+   "shot": "why",
+   "who": "kaba",
+   "text": "ここは、ぼくの ばしょだよー！",
+   "start": 46.291666666666664,
+   "duration": 1.946553
+  },
+  {
+   "id": "e03",
+   "shot": "why",
+   "who": "narrator",
+   "text": "そうやって、うんちの においで、みんなに しらせて いるんだって。",
+   "start": 48.75,
+   "duration": 3.972789
+  },
+  {
+   "id": "f01",
+   "shot": "visitor",
+   "who": "narrator",
+   "text": "おや、しらない カバさんが きたよ。くん、くん、くん。",
+   "start": 54.583333333333336,
+   "duration": 3.979932
+  },
+  {
+   "id": "f02",
+   "shot": "visitor",
+   "who": "visitor",
+   "text": "あっ！ ここは、だれかの ばしょなんだね。",
+   "start": 59.375,
+   "duration": 2.996825
+  },
+  {
+   "id": "g01",
+   "shot": "voice",
+   "who": "narrator",
+   "text": "とおくから、しらない カバの こえが きこえると…",
+   "start": 64.91666666666667,
+   "duration": 3.378571
+  },
+  {
+   "id": "g02",
+   "shot": "voice",
+   "who": "narrator",
+   "text": "もっと いっぱい、ぶるぶるぶるぶるー！",
+   "start": 70.20833333333333,
+   "duration": 2.598118
+  },
+  {
+   "id": "h01",
+   "shot": "name",
+   "who": "narrator",
+   "text": "きみも、もちものに おなまえを かくよね。",
+   "start": 74.625,
+   "duration": 2.992086
+  },
+  {
+   "id": "h02",
+   "shot": "sign",
+   "who": "narrator",
+   "text": "カバさんは、うんちで おなまえを かいて いるみたいだね。",
+   "start": 78.75,
+   "duration": 3.841088
+  },
+  {
+   "id": "i01",
+   "shot": "fish",
+   "who": "narrator",
+   "text": "かわに おちた うんちは、さかなや むしの ごはんにも なるんだよ。",
+   "start": 84.54166666666667,
+   "duration": 4.196825
+  },
+  {
+   "id": "j01",
+   "shot": "toilet",
+   "who": "narrator",
+   "text": "もしも、おうちの トイレで、カバさんが うんちを したら…",
+   "start": 90.79166666666667,
+   "duration": 4.107982
+  },
+  {
+   "id": "j02",
+   "shot": "toilet",
+   "who": "narrator",
+   "text": "ぶるぶるぶるぶるー！",
+   "start": 95.625,
+   "duration": 1.652086
+  },
+  {
+   "id": "j03",
+   "shot": "toilet",
+   "who": "girl",
+   "text": "きゃー！ トイレが たいへーん！",
+   "start": 98,
+   "duration": 2.867732
+  },
+  {
+   "id": "k01",
+   "shot": "goodbye",
+   "who": "narrator",
+   "text": "カバさんの しっぽは、『ここだよー』って しらせる しっぽ。すごいね！",
+   "start": 102.83333333333333,
+   "duration": 5.587551
+  },
+  {
+   "id": "k02",
+   "shot": "goodbye",
+   "who": "kaba",
+   "text": "またねー！",
+   "start": 108.83333333333333,
+   "duration": 0.866667
+  }
+ ]
+}
