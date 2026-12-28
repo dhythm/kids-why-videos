@@ -31,6 +31,7 @@
 | サンタさんは どこから くるの？ | [videos/santa](videos/santa) |
 | トカゲの しっぽは どうして きれても へいきなの？ | [videos/tokage](videos/tokage) |
 | カバは なんで しっぽを ふりながら うんちを するの？ | [videos/kaba](videos/kaba) |
+| かどまつと しめなわって なあに？ | [videos/kadomatsu](videos/kadomatsu) |
 
 ## 使いかた
 

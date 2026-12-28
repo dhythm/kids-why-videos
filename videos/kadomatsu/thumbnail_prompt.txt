@@ -1,0 +1,15 @@
+生成方法: Codex CLI（codex exec）の built-in image_gen
+参照画像（-i で 添付）: ../kaba/thumbnail.jpg（こうずと もじの さんこう）、この 動画の goodbye と moya の コマ（にんぎょうと かざりの すがた）
+画風: 動画に あわせて フェルト人形
+YouTube アップロード用: thumbnail.jpg（1280×720）
+
+A 16:9 landscape YouTube thumbnail for a Japanese educational video for 4-year-old children. The look is a real handmade needle-felt puppet stop-motion film: fuzzy wool characters, soft textures, miniature Japanese house set in the snow, bright sunny winter light, shallow depth of field, cheerful New Year mood.
+
+Reference images: the 1st image is the previous thumbnail of the series: use it ONLY for the layout idea and the lettering style (huge two-line rounded felt title in the upper half, big characters in the lower half). The 2nd and 3rd images are frames of this film: match the character designs, felt material and colors (the little girl with dark brown hair and bangs, pink flower hair clip, pink coat, red scarf; the small friendly New Year deity with a tall dark navy eboshi hat with a gold band, white eyebrows, small white mustache and tiny goatee, green kimono with a gold sash, holding golden ears of rice, riding a fluffy white cloud; the kadomatsu; the shimekazari rope).
+
+Title text in the upper half, exactly two lines, in very thick rounded Japanese letters that look like colorful felt cut-outs (red and orange on line 1; blue, green and pink on line 2) with a thick cream-white outline and soft shadow, perfectly legible:
+Line 1: かどまつと しめなわって
+Line 2: なあに？
+The characters must be exactly these, all hiragana, spelled correctly. No other text, letters, numbers, logos or watermark anywhere.
+
+Lower half: on the left, a big kadomatsu (three green bamboo stalks of different heights cut diagonally with pale oval cut faces, green pine needles, pink and white plum blossoms, straw-wrapped base with rope and a tiny smiling face on the base). In the center, the little girl in close-up, sparkling wide eyes and open smiling mouth, curious and delighted, one hand raised. On the right, the New Year deity on his cloud, smiling, holding golden rice ears. Directly behind and above them, just under the title and clearly visible, a thick twisted golden straw shimenawa rope stretching horizontally (thicker at the right end), with white zigzag paper streamers and an orange citrus fruit with green fern leaves at its center, hung over a wooden Japanese sliding door. Snowy roof and blue sky behind the title. Characters are large so it reads at small phone size. Faces, kadomatsu and rope are not covered by the title. Hands are simple round felt mittens without fingers. Keep all text and faces at least 5% away from the edges and the bottom right corner free of important details.
