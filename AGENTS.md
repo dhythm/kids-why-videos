@@ -103,6 +103,14 @@ ffmpeg -v error -y -i ~/.codex/generated_images/<セッション>/<ファイル>
   とまって いたら 止めて、原因を なおして から やりなおす。
 - **Codex に リポジトリを さわらせない**：`-s read-only` で よび、ファイルの コピーや 変換は よんだ がわで やる。
 
+## YouTube への 投稿
+
+- この リポジトリの 動画を YouTube に アップロード する ときは、**かならず「子ども向け」に する**。
+  `youtube-upload` スキルの `upload` には、いつも `--made-for-kids yes` を つける
+  （つけないと 申告されず、「子ども向けでは ない」あつかいに なる）。
+- `--execute` の まえの プレビューで `selfDeclaredMadeForKids` が `true` に なって いる こと、
+  アップロードの あとの `status` で `madeForKids` が `true` に なって いる ことを たしかめる。
+
 ## コミット
 
 - 動画（`videos/<なまえ>/`）を コミット する ときは、その ディレクトリの 未コミット ファイルを ぜんぶ ふくめる。
