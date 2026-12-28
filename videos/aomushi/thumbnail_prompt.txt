@@ -1,0 +1,15 @@
+生成方法: Codex CLI（codex exec）の built-in image_gen
+参照画像（-i で 添付）: ../kadomatsu/thumbnail.jpg（こうずと もじの さんこう）、この 動画の goodbye・sanagi・emerge の コマ（にんぎょうの すがた）
+画風: 動画に あわせて フェルト人形
+YouTube アップロード用: thumbnail.jpg（1280×720）
+
+A 16:9 landscape YouTube thumbnail for a Japanese educational video for 4-year-old children. The look is a real handmade needle-felt puppet stop-motion film: fuzzy wool characters, soft textures, a miniature spring cabbage field with yellow rapeseed flowers, bright sunny light, blue sky, shallow depth of field, cheerful mood.
+
+Reference images: the 1st image is the previous thumbnail of the series: use it ONLY for the layout idea and the lettering style (huge two-line rounded felt title in the upper half, big characters in the lower half). The other images are frames of this film: match the character designs, felt material and colors (the little girl with dark brown hair and bangs, pink flower hair clip, pink top; the plump bright green caterpillar with a row of small yellow dots, two tiny feelers, shiny black eyes and pink cheeks; the yellow-green chrysalis with a sleeping face, held to a brown wooden post by a white thread; the white butterfly with black wing tips, black spots, cream face and pink cheeks).
+
+Title text in the upper half, exactly two lines, in very thick rounded Japanese letters that look like colorful felt cut-outs (greens on line 1; blue, orange and pink on line 2) with a thick cream-white outline and soft shadow, perfectly legible:
+Line 1: あおむしは どうやって
+Line 2: ちょうちょに なるの？
+The characters must be exactly these, all hiragana, spelled correctly; note the small ょ twice in ちょうちょ and the small っ in どうやって. No other text, letters, numbers, arrows, logos or watermark anywhere.
+
+Lower half, the three stages read from left to right: on the left, the big caterpillar on a round cabbage, smiling; in the center, the sleeping chrysalis on its post; on the right, the big white butterfly with both wings spread wide open, happy. The little girl peeks from between the chrysalis and the butterfly, slightly behind them, sparkling wide eyes and open smiling mouth, amazed. The caterpillar and the butterfly are the largest and clearest things so it reads at small phone size. No face or wing is covered by the title. Exactly one caterpillar, one chrysalis, one butterfly, one girl. Hands are simple round felt mittens without fingers. Keep all text and faces at least 5% away from the edges and the bottom right corner free of important details.
