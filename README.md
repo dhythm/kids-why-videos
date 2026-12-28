@@ -32,6 +32,7 @@
 | トカゲの しっぽは どうして きれても へいきなの？ | [videos/tokage](videos/tokage) |
 | カバは なんで しっぽを ふりながら うんちを するの？ | [videos/kaba](videos/kaba) |
 | かどまつと しめなわって なあに？ | [videos/kadomatsu](videos/kadomatsu) |
+| あおむしは どうやって ちょうちょに なるの？ | [videos/aomushi](videos/aomushi) |
 | だいずは どうやって なっとうに なるの？ | [videos/daizu](videos/daizu) |
 
 ## 使いかた

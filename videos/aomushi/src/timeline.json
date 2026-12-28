@@ -1,0 +1,297 @@
+{
+ "fps": 24,
+ "duration": 137.95833333333334,
+ "shots": [
+  {
+   "id": "found",
+   "start": 0,
+   "duration": 9
+  },
+  {
+   "id": "title",
+   "start": 9,
+   "duration": 4.958333333333333
+  },
+  {
+   "id": "egg",
+   "start": 13.958333333333334,
+   "duration": 9.5
+  },
+  {
+   "id": "eat",
+   "start": 23.458333333333332,
+   "duration": 11.875
+  },
+  {
+   "id": "sanagi",
+   "start": 35.333333333333336,
+   "duration": 20.541666666666668
+  },
+  {
+   "id": "still",
+   "start": 55.875,
+   "duration": 8.875
+  },
+  {
+   "id": "inside",
+   "start": 64.75,
+   "duration": 8.833333333333334
+  },
+  {
+   "id": "days",
+   "start": 73.58333333333333,
+   "duration": 10.5
+  },
+  {
+   "id": "emerge",
+   "start": 84.08333333333333,
+   "duration": 22.875
+  },
+  {
+   "id": "fly",
+   "start": 106.95833333333333,
+   "duration": 5.375
+  },
+  {
+   "id": "nectar",
+   "start": 112.33333333333333,
+   "duration": 7.791666666666667
+  },
+  {
+   "id": "recap",
+   "start": 120.125,
+   "duration": 9.583333333333334
+  },
+  {
+   "id": "goodbye",
+   "start": 129.70833333333334,
+   "duration": 8.25
+  }
+ ],
+ "lines": [
+  {
+   "id": "a01",
+   "shot": "found",
+   "who": "narrator",
+   "text": "キャベツの はっぱに、だれか いるよ。",
+   "start": 1.625,
+   "duration": 3.002154
+  },
+  {
+   "id": "a02",
+   "shot": "found",
+   "who": "girl",
+   "text": "わあ！ みて！ あおむしさん！",
+   "start": 5.541666666666667,
+   "duration": 2.348549
+  },
+  {
+   "id": "b01",
+   "shot": "title",
+   "who": "girl",
+   "text": "あおむしは どうやって、ちょうちょに なるの？",
+   "start": 9.625,
+   "duration": 2.731066
+  },
+  {
+   "id": "c01",
+   "shot": "egg",
+   "who": "narrator",
+   "text": "はじまりは、ちいさな ちいさな、たまご。",
+   "start": 14.791666666666666,
+   "duration": 3.423107
+  },
+  {
+   "id": "c02",
+   "shot": "egg",
+   "who": "mushi",
+   "text": "うーん、しょ！ うまれたよー！",
+   "start": 19.25,
+   "duration": 2.901224
+  },
+  {
+   "id": "d01",
+   "shot": "eat",
+   "who": "mushi",
+   "text": "もぐもぐ、もぐもぐ。キャベツ、おいしい！",
+   "start": 24.083333333333332,
+   "duration": 3.94127
+  },
+  {
+   "id": "d02",
+   "shot": "eat",
+   "who": "narrator",
+   "text": "たべて、かわを ぬいで、また たべて。どんどん おおきく なるよ。",
+   "start": 28.75,
+   "duration": 4.968662
+  },
+  {
+   "id": "e01",
+   "shot": "sanagi",
+   "who": "narrator",
+   "text": "おおきく なったら、いとを だして、からだを とめるよ。",
+   "start": 36.166666666666664,
+   "duration": 3.604671
+  },
+  {
+   "id": "e02",
+   "shot": "sanagi",
+   "who": "mushi",
+   "text": "おちないように、ぎゅっ！",
+   "start": 40.875,
+   "duration": 1.569365
+  },
+  {
+   "id": "e03",
+   "shot": "sanagi",
+   "who": "narrator",
+   "text": "そして、さいごの かわを、ぬぐと……",
+   "start": 43.375,
+   "duration": 3.086621
+  },
+  {
+   "id": "e04",
+   "shot": "sanagi",
+   "who": "girl",
+   "text": "あっ！ かたちが かわった！",
+   "start": 49.875,
+   "duration": 2.27229
+  },
+  {
+   "id": "e05",
+   "shot": "sanagi",
+   "who": "narrator",
+   "text": "さなぎに なったよ。",
+   "start": 52.75,
+   "duration": 1.624082
+  },
+  {
+   "id": "f01",
+   "shot": "still",
+   "who": "girl",
+   "text": "さなぎさん、ねてるの？",
+   "start": 56.791666666666664,
+   "duration": 1.818503
+  },
+  {
+   "id": "f02",
+   "shot": "still",
+   "who": "narrator",
+   "text": "じっと して いるけど、なかでは、だいへんしんの まっさいちゅう！",
+   "start": 59.333333333333336,
+   "duration": 4.505147
+  },
+  {
+   "id": "g01",
+   "shot": "inside",
+   "who": "narrator",
+   "text": "あおむしの からだを つくりかえて、はねや、ながい あしを、つくって いるんだ。",
+   "start": 65.66666666666667,
+   "duration": 5.289161
+  },
+  {
+   "id": "h01",
+   "shot": "days",
+   "who": "narrator",
+   "text": "おひさまと おつきさまが、なんかいも、かわりばんこ。",
+   "start": 74.20833333333333,
+   "duration": 4.026871
+  },
+  {
+   "id": "h02",
+   "shot": "days",
+   "who": "girl",
+   "text": "あっ！ はねが、すけて みえるよ！",
+   "start": 80.16666666666667,
+   "duration": 2.613311
+  },
+  {
+   "id": "i01",
+   "shot": "emerge",
+   "who": "girl",
+   "text": "がんばれー！",
+   "start": 85.79166666666667,
+   "duration": 0.873243
+  },
+  {
+   "id": "i02",
+   "shot": "emerge",
+   "who": "mushi",
+   "text": "よいしょ、よいしょ。でたー！",
+   "start": 87.58333333333333,
+   "duration": 2.882268
+  },
+  {
+   "id": "i03",
+   "shot": "emerge",
+   "who": "mushi",
+   "text": "あれれ？ はねが、しわしわだ。",
+   "start": 91.66666666666667,
+   "duration": 2.913719
+  },
+  {
+   "id": "i04",
+   "shot": "emerge",
+   "who": "narrator",
+   "text": "だいじょうぶ。ゆっくり、ゆっくり、のびて いくよ。",
+   "start": 95.20833333333333,
+   "duration": 4.19254
+  },
+  {
+   "id": "i05",
+   "shot": "emerge",
+   "who": "mushi",
+   "text": "ぴーん！ ちょうちょに なったよ！",
+   "start": 103.04166666666667,
+   "duration": 2.315601
+  },
+  {
+   "id": "j01",
+   "shot": "fly",
+   "who": "mushi",
+   "text": "わーい！ とべたよー！",
+   "start": 107.95833333333333,
+   "duration": 1.747778
+  },
+  {
+   "id": "k01",
+   "shot": "nectar",
+   "who": "narrator",
+   "text": "もう、はっぱは たべないよ。ストローみたいな くちで、はなの みつを のむんだ。",
+   "start": 113.25,
+   "duration": 5.450998
+  },
+  {
+   "id": "l01",
+   "shot": "recap",
+   "who": "narrator",
+   "text": "たまご、あおむし、さなぎ、ちょうちょ。",
+   "start": 120.75,
+   "duration": 4.150136
+  },
+  {
+   "id": "l02",
+   "shot": "recap",
+   "who": "girl",
+   "text": "みーんな、おなじ こ なんだね！",
+   "start": 125.70833333333333,
+   "duration": 2.692063
+  },
+  {
+   "id": "m01",
+   "shot": "goodbye",
+   "who": "narrator",
+   "text": "はるに なったら、キャベツばたけで さがして みてね。",
+   "start": 130.41666666666666,
+   "duration": 3.357687
+  },
+  {
+   "id": "m02",
+   "shot": "goodbye",
+   "who": "mushi",
+   "text": "またねー！",
+   "start": 134.5,
+   "duration": 0.831383
+  }
+ ]
+}

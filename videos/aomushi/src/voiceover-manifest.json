@@ -1,0 +1,114 @@
+{
+  "a01": {
+    "duration": 3.002154,
+    "hash": "fefa6906bfc1"
+  },
+  "a02": {
+    "duration": 2.348549,
+    "hash": "1c99f604269a"
+  },
+  "b01": {
+    "duration": 2.731066,
+    "hash": "8eb29b5d0e3a"
+  },
+  "c01": {
+    "duration": 3.423107,
+    "hash": "45e82a261bcd"
+  },
+  "c02": {
+    "duration": 2.901224,
+    "hash": "36c3a0e6c9f0"
+  },
+  "d01": {
+    "duration": 3.94127,
+    "hash": "98e9190ce510"
+  },
+  "d02": {
+    "duration": 4.968662,
+    "hash": "82449d261473"
+  },
+  "e01": {
+    "duration": 3.604671,
+    "hash": "593d6db0fbec"
+  },
+  "e02": {
+    "duration": 1.569365,
+    "hash": "b6348b9853df"
+  },
+  "e03": {
+    "duration": 3.086621,
+    "hash": "9b99ee67baa5"
+  },
+  "e04": {
+    "duration": 2.27229,
+    "hash": "6e1fc9a76520"
+  },
+  "e05": {
+    "duration": 1.624082,
+    "hash": "80ad50a913c3"
+  },
+  "f01": {
+    "duration": 1.818503,
+    "hash": "defc5aeb6b53"
+  },
+  "f02": {
+    "duration": 4.505147,
+    "hash": "10b72e214541"
+  },
+  "g01": {
+    "duration": 5.289161,
+    "hash": "f93d4a0b31e8"
+  },
+  "h01": {
+    "duration": 4.026871,
+    "hash": "464db2bed9a3"
+  },
+  "h02": {
+    "duration": 2.613311,
+    "hash": "6b0fb65601e1"
+  },
+  "i01": {
+    "duration": 0.873243,
+    "hash": "07e1936b803e"
+  },
+  "i02": {
+    "duration": 2.882268,
+    "hash": "c00518034a21"
+  },
+  "i03": {
+    "duration": 2.913719,
+    "hash": "4e77cc8f548a"
+  },
+  "i04": {
+    "duration": 4.19254,
+    "hash": "2938a53bdead"
+  },
+  "i05": {
+    "duration": 2.315601,
+    "hash": "837690a3e025"
+  },
+  "j01": {
+    "duration": 1.747778,
+    "hash": "f8767a69006c"
+  },
+  "k01": {
+    "duration": 5.450998,
+    "hash": "42f9e43c4896"
+  },
+  "l01": {
+    "duration": 4.150136,
+    "hash": "363a68c89cec"
+  },
+  "l02": {
+    "duration": 2.692063,
+    "hash": "e0317224ac92"
+  },
+  "m01": {
+    "duration": 3.357687,
+    "hash": "018bf9da7807"
+  },
+  "m02": {
+    "duration": 0.831383,
+    "hash": "e5ca73b63542"
+  }
+}
