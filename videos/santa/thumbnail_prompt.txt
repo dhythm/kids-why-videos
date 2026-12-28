@@ -1,0 +1,16 @@
+生成方法: Codex CLI（codex exec）の built-in image_gen
+モデル: gpt-6.1-sol（-m で 指定。既定の モデルは この アカウントで つかえなかった）
+参照画像（-i で 添付）: ../akachan/thumbnail.jpg（こうずの さんこう）、この 動画の goodbye と window の コマ（にんぎょうの すがた）
+画風: いつもの ガッシュ風では なく、動画に あわせて フェルト人形
+YouTube アップロード用: thumbnail.jpg（1280×720）
+
+A 16:9 landscape YouTube thumbnail for a Japanese picture-book style video for 4-year-old children. The look is a real handmade needle-felt puppet stop-motion film: fuzzy wool characters, soft knitted textures, cotton snow, miniature set, warm cinematic lighting, shallow depth of field, cozy Christmas night.
+
+Reference images: the 1st image is the previous thumbnail of the series: use it ONLY for the layout idea (huge two-line rounded title in the upper half, big characters in the lower half). The 2nd and 3rd images are frames of this film: match the character designs, felt material and colors exactly (Santa with red felt hat, fluffy white beard, pink cheeks and button-like eyes; the little girl with dark brown yarn hair and bangs, pink flower hair clip, pink knit dress; the smiling glowing yellow star with a tiny face; the round snowy mountain with two big ears, purple-pink inside).
+
+Title text in the upper half, exactly two lines, in very thick rounded Japanese letters that look like colorful felt cut-outs (red, orange, green, blue, pink) with a thick cream-white outline and soft shadow, perfectly legible:
+Line 1: サンタさんは
+Line 2: どこから くるの？
+The characters must be exactly these, spelled correctly, katakana サンタ then hiragana さんは. No other text, letters, numbers, logos or watermark anywhere.
+
+Lower half: on the left, the little girl in close-up, looking up in wonder with sparkling eyes and open smiling mouth, one hand reaching up toward the small smiling glowing star floating at the center. On the right, a big jolly Santa in close-up, one hand cupped behind his ear as if listening, happy smile. Between and behind them, clearly visible, the snowy mountain with two large cute ears, with green aurora in a deep blue starry sky, small snowy fir trees, a tiny log cabin with lit window. Characters are large so it reads at small phone size. Faces fully visible, not covered by the title. Hands are simple round felt mittens without fingers. Keep all text and faces at least 5% away from the edges and the bottom right corner free of important details.

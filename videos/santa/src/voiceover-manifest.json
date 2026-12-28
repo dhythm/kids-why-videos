@@ -1,0 +1,126 @@
+{
+  "a01": {
+    "duration": 4.588163,
+    "hash": "e1abc99a7547"
+  },
+  "a02": {
+    "duration": 3.491655,
+    "hash": "9e9fc98254b0"
+  },
+  "a03": {
+    "duration": 3.85449,
+    "hash": "69c86b8336fb"
+  },
+  "b01": {
+    "duration": 4.201179,
+    "hash": "59b4bd44a296"
+  },
+  "c01": {
+    "duration": 5.271723,
+    "hash": "1e685b936498"
+  },
+  "c02": {
+    "duration": 5.331655,
+    "hash": "70e68df8099b"
+  },
+  "d01": {
+    "duration": 4.378027,
+    "hash": "008a99aa61bd"
+  },
+  "d02": {
+    "duration": 4.440658,
+    "hash": "74576e1519d6"
+  },
+  "d03": {
+    "duration": 2.979388,
+    "hash": "b4501670bc1e"
+  },
+  "e01": {
+    "duration": 5.274263,
+    "hash": "f10a6de33aaa"
+  },
+  "f01": {
+    "duration": 2.6139,
+    "hash": "b4f914970d52"
+  },
+  "f02": {
+    "duration": 5.317687,
+    "hash": "100e5b1a0cdc"
+  },
+  "f03": {
+    "duration": 3.813696,
+    "hash": "0ae9c62b30e5"
+  },
+  "g01": {
+    "duration": 1.696508,
+    "hash": "2ff5c6ccf73d"
+  },
+  "g02": {
+    "duration": 5.018073,
+    "hash": "bb048382f500"
+  },
+  "h01": {
+    "duration": 3.286327,
+    "hash": "b882a974fb53"
+  },
+  "h02": {
+    "duration": 3.090522,
+    "hash": "bfe0faa7c547"
+  },
+  "h03": {
+    "duration": 5.584739,
+    "hash": "c4633523dec5"
+  },
+  "i01": {
+    "duration": 4.570204,
+    "hash": "eb67244981c4"
+  },
+  "i02": {
+    "duration": 1.684059,
+    "hash": "ee1b7ccc6fa6"
+  },
+  "j01": {
+    "duration": 5.036893,
+    "hash": "b37baab6dd74"
+  },
+  "j02": {
+    "duration": 2.316893,
+    "hash": "361d80dba959"
+  },
+  "k01": {
+    "duration": 2.877846,
+    "hash": "4896694f0a73"
+  },
+  "k02": {
+    "duration": 1.278481,
+    "hash": "79b367bbd327"
+  },
+  "l01": {
+    "duration": 3.701474,
+    "hash": "39aad1f49a96"
+  },
+  "l02": {
+    "duration": 2.939184,
+    "hash": "32f67cde29a8"
+  },
+  "l03": {
+    "duration": 4.270907,
+    "hash": "dec0e43364dd"
+  },
+  "l04": {
+    "duration": 1.746236,
+    "hash": "3c370f5e4e90"
+  },
+  "m01": {
+    "duration": 3.212177,
+    "hash": "6cbd51b12d93"
+  },
+  "m02": {
+    "duration": 3.23483,
+    "hash": "502ef4ec8703"
+  },
+  "l02b": {
+    "duration": 1.729546,
+    "hash": "af163100b3cb"
+  }
+}

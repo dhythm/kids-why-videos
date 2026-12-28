@@ -27,6 +27,12 @@
 | うどんは なんで のびるの？ | [videos/udon](videos/udon) |
 | おすもうさんと おふろに はいると、どうして おゆが あふれるの？ | [videos/ofuro](videos/ofuro) |
 | おはかって なあに？ | [videos/ohaka](videos/ohaka) |
+| ミミズって どんな いきもの？ | [videos/mimizu](videos/mimizu) |
+| あかちゃんは おなかの なかで どうやって おおきく なるの？ | [videos/akachan](videos/akachan) |
+| サンタさんは どこから くるの？ | [videos/santa](videos/santa) |
+| トカゲの しっぽは どうして きれても へいきなの？ | [videos/tokage](videos/tokage) |
+| カバは なんで しっぽを ふりながら うんちを するの？ | [videos/kaba](videos/kaba) |
+| かどまつと しめなわって なあに？ | [videos/kadomatsu](videos/kadomatsu) |
 
 ## 使いかた
 
@@ -41,3 +47,16 @@ npm test                                   # 全部の動画の テスト
 動画ごとに Remotion の バージョンが ちがっても、npm workspaces が それぞれに あわせて 入れます。
 
 それぞれの 動画は、もとの リポジトリから コミット履歴ごと 取りこんでいます（`git subtree`）。
+
+## YouTube への投稿
+
+Codex に「`$youtube-upload` で `videos/udon` の完成版とサムネイルを投稿前にプレビューして」と頼めます。
+プレビューでは YouTube に送信しません。投稿には Google の認証が必要です。
+
+別の Mac で使うときは、Node.js 24.2 以降で次のコマンドを実行し、
+[初回設定](.agents/skills/youtube-upload/references/setup.md) に沿って投稿先を指定します。
+ルートの `youtube-upload.json` は Git 管理外です。認証用の JSON はリポジトリの外に保存してください。
+
+```bash
+npm ci --prefix .agents/skills/youtube-upload --omit=dev --ignore-scripts
+```
