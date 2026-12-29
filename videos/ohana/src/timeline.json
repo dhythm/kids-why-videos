@@ -1,0 +1,294 @@
+{
+ "fps": 24,
+ "duration": 131.375,
+ "shots": [
+  {
+   "id": "garden",
+   "start": 0,
+   "duration": 10.916666666666666
+  },
+  {
+   "id": "title",
+   "start": 10.916666666666666,
+   "duration": 4.708333333333333
+  },
+  {
+   "id": "seed",
+   "start": 15.625,
+   "duration": 14.208333333333334
+  },
+  {
+   "id": "under",
+   "start": 29.833333333333332,
+   "duration": 11.291666666666666
+  },
+  {
+   "id": "sprout",
+   "start": 41.125,
+   "duration": 8.166666666666666
+  },
+  {
+   "id": "grow",
+   "start": 49.291666666666664,
+   "duration": 9.458333333333334
+  },
+  {
+   "id": "bud",
+   "start": 58.75,
+   "duration": 12.041666666666666
+  },
+  {
+   "id": "bloom",
+   "start": 70.79166666666667,
+   "duration": 8.916666666666666
+  },
+  {
+   "id": "want",
+   "start": 79.70833333333333,
+   "duration": 7.416666666666667
+  },
+  {
+   "id": "moshimo",
+   "start": 87.125,
+   "duration": 11.083333333333334
+  },
+  {
+   "id": "promise",
+   "start": 98.20833333333333,
+   "duration": 10.291666666666666
+  },
+  {
+   "id": "gift",
+   "start": 108.5,
+   "duration": 7.458333333333333
+  },
+  {
+   "id": "recap",
+   "start": 115.95833333333333,
+   "duration": 8
+  },
+  {
+   "id": "goodbye",
+   "start": 123.95833333333333,
+   "duration": 7.416666666666667
+  }
+ ],
+ "lines": [
+  {
+   "id": "a01",
+   "shot": "garden",
+   "who": "narrator",
+   "text": "おさんぽの みち。おとなりの おにわに、おおきな おはなが さいて いるよ。",
+   "start": 1.4166666666666667,
+   "duration": 5.746372
+  },
+  {
+   "id": "a02",
+   "shot": "garden",
+   "who": "girl",
+   "text": "わあ！ ひまわりだ！",
+   "start": 8,
+   "duration": 1.68805
+  },
+  {
+   "id": "b01",
+   "shot": "title",
+   "who": "girl",
+   "text": "おはなは、どうやって さくの？",
+   "start": 11.541666666666666,
+   "duration": 2.346689
+  },
+  {
+   "id": "c01",
+   "shot": "seed",
+   "who": "narrator",
+   "text": "はじまりは、ちいさな たね。おとなりの おばあちゃんが、うえたんだよ。",
+   "start": 16.25,
+   "duration": 4.955329
+  },
+  {
+   "id": "c02",
+   "shot": "seed",
+   "who": "narrator",
+   "text": "つちに あなを あけて、ぽとん。",
+   "start": 21.833333333333332,
+   "duration": 2.603696
+  },
+  {
+   "id": "c03",
+   "shot": "seed",
+   "who": "baba",
+   "text": "おおきく なあれ。",
+   "start": 26.166666666666668,
+   "duration": 2.126259
+  },
+  {
+   "id": "d01",
+   "shot": "under",
+   "who": "narrator",
+   "text": "つちの なかで、たねは おみずを ごくごく。",
+   "start": 30.458333333333332,
+   "duration": 3.795465
+  },
+  {
+   "id": "d02",
+   "shot": "under",
+   "who": "narrator",
+   "text": "ねっこが、したへ にょきっ！ めが、うえへ にょきにょきっ！",
+   "start": 35.083333333333336,
+   "duration": 5.008095
+  },
+  {
+   "id": "e01",
+   "shot": "sprout",
+   "who": "mebae",
+   "text": "ぽんっ！ こんにちはー！",
+   "start": 42.125,
+   "duration": 1.794082
+  },
+  {
+   "id": "e02",
+   "shot": "sprout",
+   "who": "narrator",
+   "text": "めが でたよ。ふたばが ひらいたね。",
+   "start": 44.75,
+   "duration": 3.222449
+  },
+  {
+   "id": "f01",
+   "shot": "grow",
+   "who": "narrator",
+   "text": "おばあちゃんは、まいにち おせわを しました。",
+   "start": 49.916666666666664,
+   "duration": 3.08449
+  },
+  {
+   "id": "f02",
+   "shot": "grow",
+   "who": "narrator",
+   "text": "おみずと、おひさまで、ぐんぐん、ぐんぐん！",
+   "start": 53.708333333333336,
+   "duration": 3.340748
+  },
+  {
+   "id": "g01",
+   "shot": "bud",
+   "who": "narrator",
+   "text": "あれ？ てっぺんに、みどりの まるい もの。これが、つぼみだよ。",
+   "start": 59.375,
+   "duration": 5.467551
+  },
+  {
+   "id": "g02",
+   "shot": "bud",
+   "who": "narrator",
+   "text": "なかには、ちいさな はなびらが、ぎゅーっ！",
+   "start": 65.75,
+   "duration": 3.401043
+  },
+  {
+   "id": "h01",
+   "shot": "bloom",
+   "who": "narrator",
+   "text": "はなびらが、すこしずつ のびて、そとへ、そとへ、ひらいて…",
+   "start": 71.41666666666667,
+   "duration": 5.051134
+  },
+  {
+   "id": "h02",
+   "shot": "bloom",
+   "who": "hima",
+   "text": "さいたよー！",
+   "start": 77.20833333333333,
+   "duration": 0.879615
+  },
+  {
+   "id": "i01",
+   "shot": "want",
+   "who": "girl",
+   "text": "きれいだなあ。ぬいて、もって かえっちゃおうかな？",
+   "start": 80.41666666666667,
+   "duration": 3.730907
+  },
+  {
+   "id": "i02",
+   "shot": "want",
+   "who": "hima",
+   "text": "まって、まってー！",
+   "start": 84.75,
+   "duration": 1.24288
+  },
+  {
+   "id": "j01",
+   "shot": "moshimo",
+   "who": "narrator",
+   "text": "もしも ぬいちゃうと、おみずが のめなくて、しおれちゃう。",
+   "start": 88.04166666666667,
+   "duration": 4.168413
+  },
+  {
+   "id": "j02",
+   "shot": "moshimo",
+   "who": "narrator",
+   "text": "だいじに そだてた おばあちゃんも、かなしいよ。",
+   "start": 93.04166666666667,
+   "duration": 3.842948
+  },
+  {
+   "id": "k01",
+   "shot": "promise",
+   "who": "girl",
+   "text": "そっか。ひとの おはなは、かってに ぬかないよ！",
+   "start": 98.83333333333333,
+   "duration": 3.942336
+  },
+  {
+   "id": "k02",
+   "shot": "promise",
+   "who": "narrator",
+   "text": "うん！ みて、においを かいで、たのしもうね。",
+   "start": 103.5,
+   "duration": 3.383923
+  },
+  {
+   "id": "l01",
+   "shot": "gift",
+   "who": "baba",
+   "text": "ありがとう。たねが できたら、わけて あげるね。",
+   "start": 109.5,
+   "duration": 3.270113
+  },
+  {
+   "id": "l02",
+   "shot": "gift",
+   "who": "girl",
+   "text": "やったー！",
+   "start": 113.375,
+   "duration": 1.042041
+  },
+  {
+   "id": "m01",
+   "shot": "recap",
+   "who": "narrator",
+   "text": "たねを うえて、めが でて、つぼみに なって、おはなが さく！",
+   "start": 116.58333333333333,
+   "duration": 5.959184
+  },
+  {
+   "id": "n01",
+   "shot": "goodbye",
+   "who": "narrator",
+   "text": "きみは、どんな おはなを そだてたい？",
+   "start": 124.66666666666667,
+   "duration": 2.591361
+  },
+  {
+   "id": "n02",
+   "shot": "goodbye",
+   "who": "hima",
+   "text": "またねー！",
+   "start": 127.95833333333333,
+   "duration": 0.802744
+  }
+ ]
+}
