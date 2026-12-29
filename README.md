@@ -34,6 +34,8 @@
 | カバは なんで しっぽを ふりながら うんちを するの？ | [videos/kaba](videos/kaba) |
 | かどまつと しめなわって なあに？ | [videos/kadomatsu](videos/kadomatsu) |
 | おはなは どうやって さくの？ | [videos/ohana](videos/ohana) |
+| あおむしは どうやって ちょうちょに なるの？ | [videos/aomushi](videos/aomushi) |
+| だいずは どうやって なっとうに なるの？ | [videos/daizu](videos/daizu) |
 
 ## 使いかた
 
