@@ -37,6 +37,7 @@
 | あおむしは どうやって ちょうちょに なるの？ | [videos/aomushi](videos/aomushi) |
 | だいずは どうやって なっとうに なるの？ | [videos/daizu](videos/daizu) |
 | おそらの くもは なんで いろが かわるの？ | [videos/kumo-iro](videos/kumo-iro) |
+| じんじゃと おてらは なにが ちがうの？ | [videos/jinja-otera](videos/jinja-otera) |
 
 ## 使いかた
 

@@ -1,0 +1,39 @@
+{
+  "name": "jinja-otera",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "こども向け「じんじゃと おてらは なにが ちがうの？」フェルト人形風 3Dアニメ（Three.js + Remotion）",
+  "repository": {},
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@remotion/cli": "4.0.535",
+    "@remotion/google-fonts": "4.0.535",
+    "@remotion/media": "4.0.535",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.535",
+    "three": "^0.186.1"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.535",
+    "@types/react": "19.2.7",
+    "@types/three": "^0.186.0",
+    "@types/web": "0.0.166",
+    "eslint": "9.39.5",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "lint": "eslint src && tsc",
+    "voiceover": "node --env-file-if-exists=../../.env --env-file-if-exists=.env scripts/generate-voiceover.ts",
+    "plan": "node scripts/plan-timeline.ts",
+    "music": "uv run -q --no-project --with numpy python scripts/make_music.py",
+    "test": "node --test src/lib/*.test.ts",
+    "render": "npm run music && node scripts/render.mjs 'out/じんじゃと おてらは なにが ちがうの？.mp4'",
+    "thumbnail": "sh scripts/thumbnail.sh",
+    "finish": "npm run render && npm run thumbnail"
+  }
+}

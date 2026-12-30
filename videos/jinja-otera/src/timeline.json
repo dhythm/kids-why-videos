@@ -1,0 +1,284 @@
+{
+ "fps": 24,
+ "duration": 137.33333333333334,
+ "shots": [
+  {
+   "id": "walk",
+   "start": 0,
+   "duration": 13.708333333333334
+  },
+  {
+   "id": "title",
+   "start": 13.708333333333334,
+   "duration": 5.416666666666667
+  },
+  {
+   "id": "torii",
+   "start": 19.125,
+   "duration": 10.375
+  },
+  {
+   "id": "kami",
+   "start": 29.5,
+   "duration": 13.916666666666666
+  },
+  {
+   "id": "clap",
+   "start": 43.416666666666664,
+   "duration": 11.166666666666666
+  },
+  {
+   "id": "gate",
+   "start": 54.583333333333336,
+   "duration": 10.125
+  },
+  {
+   "id": "hotoke",
+   "start": 64.70833333333333,
+   "duration": 10.583333333333334
+  },
+  {
+   "id": "gassho",
+   "start": 75.29166666666667,
+   "duration": 13.625
+  },
+  {
+   "id": "bell",
+   "start": 88.91666666666667,
+   "duration": 13.125
+  },
+  {
+   "id": "quiz",
+   "start": 102.04166666666667,
+   "duration": 15.208333333333334
+  },
+  {
+   "id": "recap",
+   "start": 117.25,
+   "duration": 11.416666666666666
+  },
+  {
+   "id": "goodbye",
+   "start": 128.66666666666666,
+   "duration": 8.666666666666666
+  }
+ ],
+ "lines": [
+  {
+   "id": "a01",
+   "shot": "walk",
+   "who": "narrator",
+   "text": "てくてく、おさんぽ。あれれ？ にている ところが、ふたつ あるよ。",
+   "start": 1.625,
+   "duration": 6.112653
+  },
+  {
+   "id": "a02",
+   "shot": "walk",
+   "who": "girl",
+   "text": "あっちは あかい もん。こっちは おおきな やねの もん！",
+   "start": 8.375,
+   "duration": 4.414694
+  },
+  {
+   "id": "b01",
+   "shot": "title",
+   "who": "girl",
+   "text": "じんじゃと おてらは、なにが ちがうの？",
+   "start": 14.333333333333334,
+   "duration": 3.160816
+  },
+  {
+   "id": "c01",
+   "shot": "torii",
+   "who": "koma",
+   "text": "わん！ こっちは じんじゃ。めじるしは、とりいだよ！",
+   "start": 20.125,
+   "duration": 4.022857
+  },
+  {
+   "id": "c02",
+   "shot": "torii",
+   "who": "narrator",
+   "text": "とりいは、かみさまの ばしょへの いりぐち なんだって。",
+   "start": 24.75,
+   "duration": 3.526531
+  },
+  {
+   "id": "d01",
+   "shot": "kami",
+   "who": "narrator",
+   "text": "じんじゃは、かみさまを おまつりする ところ。",
+   "start": 30.333333333333332,
+   "duration": 3.213061
+  },
+  {
+   "id": "d02",
+   "shot": "kami",
+   "who": "narrator",
+   "text": "やまや、うみや、おおきな き。いろんな ところに、かみさまが いるって、むかしから かんがえられて きたんだよ。",
+   "start": 34.083333333333336,
+   "duration": 8.019592
+  },
+  {
+   "id": "e01",
+   "shot": "clap",
+   "who": "koma",
+   "text": "おまいりは、ぺこり、ぺこり。",
+   "start": 44.416666666666664,
+   "duration": 2.612245
+  },
+  {
+   "id": "e02",
+   "shot": "clap",
+   "who": "koma",
+   "text": "ぱん、ぱん！",
+   "start": 48.041666666666664,
+   "duration": 1.044898
+  },
+  {
+   "id": "e03",
+   "shot": "clap",
+   "who": "koma",
+   "text": "さいごに もういちど、ぺこり。",
+   "start": 50.416666666666664,
+   "duration": 2.533878
+  },
+  {
+   "id": "f01",
+   "shot": "gate",
+   "who": "kozo",
+   "text": "こっちは、おてら。りっぱな もんが、めじるしだよ。",
+   "start": 55.583333333333336,
+   "duration": 3.761633
+  },
+  {
+   "id": "f02",
+   "shot": "gate",
+   "who": "narrator",
+   "text": "おてらの もんは、さんもんって いうんだ。",
+   "start": 60.083333333333336,
+   "duration": 3.422041
+  },
+  {
+   "id": "g01",
+   "shot": "hotoke",
+   "who": "narrator",
+   "text": "おてらに いるのは、ほとけさま。",
+   "start": 65.625,
+   "duration": 2.821224
+  },
+  {
+   "id": "g02",
+   "shot": "hotoke",
+   "who": "narrator",
+   "text": "ほとけさまの おしえを、たいせつに つたえて きた ところ なんだよ。",
+   "start": 69.08333333333333,
+   "duration": 4.780408
+  },
+  {
+   "id": "h01",
+   "shot": "gassho",
+   "who": "girl",
+   "text": "おてらでも、ぱんぱんって するの？",
+   "start": 76,
+   "duration": 2.638367
+  },
+  {
+   "id": "h02",
+   "shot": "gassho",
+   "who": "kozo",
+   "text": "ううん、たたかないよ。しずかに、てを あわせるんだ。",
+   "start": 79.16666666666667,
+   "duration": 4.127347
+  },
+  {
+   "id": "h03",
+   "shot": "gassho",
+   "who": "narrator",
+   "text": "そっと あわせて、ぺこり。",
+   "start": 84,
+   "duration": 3.186939
+  },
+  {
+   "id": "i01",
+   "shot": "bell",
+   "who": "kozo",
+   "text": "ゴーン！",
+   "start": 90.33333333333333,
+   "duration": 1.358367
+  },
+  {
+   "id": "i02",
+   "shot": "bell",
+   "who": "narrator",
+   "text": "おおきな かねが ある おてらも あるよ。おおみそかの よるに きこえる、じょやの かねだね。",
+   "start": 93.91666666666667,
+   "duration": 6.50449
+  },
+  {
+   "id": "j01",
+   "shot": "quiz",
+   "who": "narrator",
+   "text": "さあ、クイズだよ。とりいが あるのは、どっち？",
+   "start": 102.75,
+   "duration": 4.04898
+  },
+  {
+   "id": "j02",
+   "shot": "quiz",
+   "who": "girl",
+   "text": "じんじゃ！",
+   "start": 108.41666666666667,
+   "duration": 0.757551
+  },
+  {
+   "id": "j03",
+   "shot": "quiz",
+   "who": "narrator",
+   "text": "しずかに てを あわせるのは、どっち？",
+   "start": 110.58333333333333,
+   "duration": 3.108571
+  },
+  {
+   "id": "j04",
+   "shot": "quiz",
+   "who": "girl",
+   "text": "おてら！",
+   "start": 115.33333333333333,
+   "duration": 0.705306
+  },
+  {
+   "id": "k01",
+   "shot": "recap",
+   "who": "narrator",
+   "text": "じんじゃは、とりいと かみさま。おてらは、もんと ほとけさま。",
+   "start": 117.75,
+   "duration": 5.746939
+  },
+  {
+   "id": "k02",
+   "shot": "recap",
+   "who": "narrator",
+   "text": "どっちも、「ありがとう」を つたえる、たいせつな ばしょだよ。",
+   "start": 124.125,
+   "duration": 3.604898
+  },
+  {
+   "id": "l01",
+   "shot": "goodbye",
+   "who": "narrator",
+   "text": "おさんぽで みつけたら、どっちかなって、くらべて みてね。",
+   "start": 129.29166666666666,
+   "duration": 3.813878
+  },
+  {
+   "id": "l02",
+   "shot": "goodbye",
+   "who": "koma",
+   "text": "またねー！",
+   "start": 133.83333333333334,
+   "duration": 0.888163
+  }
+ ]
+}
