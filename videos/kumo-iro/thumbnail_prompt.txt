@@ -1,0 +1,15 @@
+生成方法: Codex CLI（codex exec）の built-in image_gen（scripts/finish.sh）
+参照画像（-i で 添付）: ../aomushi/thumbnail.jpg（こうずと もじの さんこう）、この 動画の dark・white・pink の コマ（にんぎょうの すがた）
+画風: 動画に あわせて フェルト人形
+YouTube アップロード用: thumbnail.jpg（1280×720）
+
+A 16:9 landscape YouTube thumbnail for a Japanese educational video for 4-year-old children. The look is a real handmade needle-felt puppet stop-motion film: fuzzy wool characters, soft textures, a miniature green meadow with small flowers, shallow depth of field, cheerful mood.
+
+Reference images: the 1st image is the previous thumbnail of the series: use it ONLY for the layout idea and the lettering style (huge two-line rounded felt title in the upper half, big characters in the lower half). The other images are frames of this film: match the character designs, felt material and colors (the little girl with dark brown hair and bangs, pink flower hair clip, pink dress; the round fluffy cloud character with shiny black eyes, pink cheeks and a small smile).
+
+Title text in the upper half, exactly two lines, in very thick rounded Japanese letters that look like colorful felt cut-outs (blues on line 1; orange, pink and purple on line 2) with a thick cream-white outline and soft shadow, perfectly legible:
+Line 1: おそらの くもは
+Line 2: なんで いろが かわるの？
+The characters must be exactly these, all hiragana, spelled correctly. No other text, letters, numbers, arrows, logos or watermark anywhere.
+
+Lower half: three big fluffy cloud characters side by side, the same friendly character in three colors, read from left to right: a pure white one smiling, a dark gray rain cloud with a surprised open mouth and a few blue raindrops below it, and a glowing orange-pink sunset one with happy closed eyes. The sky behind them changes smoothly from bright blue on the left, to stormy gray-blue in the center, to a pink and orange sunset on the right. The little girl stands in front, slightly right of the center between the gray and the orange cloud, looking up with sparkling wide eyes and an open smiling mouth, amazed. The clouds are the largest and clearest things so it reads at small phone size. No face is covered by the title. Exactly three cloud characters and one girl. Hands are simple round felt mittens without fingers. Keep all text and faces at least 5% away from the edges and the bottom right corner free of important details.
