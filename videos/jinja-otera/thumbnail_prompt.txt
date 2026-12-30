@@ -1,3 +1,8 @@
+生成方法: Codex CLI（codex exec）の built-in image_gen
+参照画像（-i で 添付）: ../kadomatsu/thumbnail.jpg（こうずと もじの さんこう）、この 動画の goodbye と gate の コマ（にんぎょうと たてものの すがた）
+画風: 動画に あわせて フェルト人形
+YouTube アップロード用: thumbnail.jpg（1280×720）
+
 A 16:9 landscape YouTube thumbnail for a Japanese educational video for 4-year-old children about the difference between a Shinto shrine and a Buddhist temple. The look is a real handmade needle-felt puppet stop-motion film: fuzzy wool characters, soft textures, miniature set, bright sunny light, shallow depth of field, cheerful mood.
 
 Reference images: the 1st image is a previous thumbnail of the series: use it ONLY for the layout idea and the lettering style (huge two-line rounded felt title in the upper half, big characters in the lower half). The 2nd and 3rd images are frames of this film: match the character designs, felt material and colors (the little girl with long dark brown hair and bangs, pink flower hair clip, pink dress, no scarf; the small white guardian dog with a curly teal mane, a red collar and a golden bell; the little boy monk with a shaved head, navy blue robe and an orange sash; the vermilion torii gate with a straw rope and white zigzag paper streamers; the wooden temple gate with a curved blue-gray tiled roof).
